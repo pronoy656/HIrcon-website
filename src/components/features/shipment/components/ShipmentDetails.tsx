@@ -40,7 +40,7 @@ export const ShipmentDetails = React.memo(function ShipmentDetails({
 
   return (
     <div className="bg-white rounded-2xl shadow-sm border border-gray-100">
-      <div className="bg-[#081b4c] border-b border-[#081b4c] p-5 rounded-t-2xl">
+      <div className="bg-[#04147A] border-b border-[#04147A] p-5 rounded-t-2xl">
         <h2 className="text-lg font-extrabold text-white tracking-tight">Step 3: Package & Shipment Details</h2>
         <p className="text-xs text-blue-100 font-medium mt-0.5">Define your package size and required service.</p>
       </div>
@@ -60,7 +60,7 @@ export const ShipmentDetails = React.memo(function ShipmentDetails({
                   type="checkbox"
                   checked={hasEnhancedCover}
                   onChange={(e) => setHasEnhancedCover(e.target.checked)}
-                  className="w-3.5 h-3.5 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]"
+                  className="w-3.5 h-3.5 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]"
                 />
                 <span className="text-xs">Optional</span>
               </label>

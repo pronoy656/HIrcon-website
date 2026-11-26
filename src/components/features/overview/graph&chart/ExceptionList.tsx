@@ -47,7 +47,7 @@ export function ExceptionList() {
                 <div className="flex items-center">
                   <input 
                     type="checkbox" 
-                    className="w-4 h-4 text-[#081b4c] rounded focus:ring-[#081b4c] cursor-pointer"
+                    className="w-4 h-4 text-[#04147A] rounded focus:ring-[#04147A] cursor-pointer"
                     checked={row.selected}
                     onChange={() => toggleException(row.id)}
                   />

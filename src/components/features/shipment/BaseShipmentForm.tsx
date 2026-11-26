@@ -366,11 +366,38 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
     "Next Day Timed 1300 to 1700": "UK: Delivery Day(s) - 1"
   };
 
-  const renderSummaryBlock = () => (
+  const renderSummaryBlock = (showAddresses = false) => (
     <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col mt-8">
-      <div className="bg-[#081b4c] border-b border-[#081b4c] p-4">
+      <div className="bg-[#04147A] border-b border-[#04147A] p-4">
         <h2 className="text-base font-extrabold text-white tracking-tight">Summary</h2>
       </div>
+      {showAddresses && (
+        <div className="p-6 pb-0 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="bg-gray-50/50 p-6 rounded-2xl border border-gray-100">
+            <h3 className="font-bold text-lg text-gray-900 border-b border-gray-100 pb-3 mb-4">Collection Address</h3>
+            <div className="text-sm text-gray-600 space-y-1.5">
+              <p><span className="font-semibold text-gray-900">Name:</span> Jane Doe</p>
+              <p><span className="font-semibold text-gray-900">Company:</span> Acme Corp</p>
+              <p><span className="font-semibold text-gray-900">Address:</span> 123 Main St, Suite 100</p>
+              <p><span className="font-semibold text-gray-900">City/Postcode:</span> London, SW1A 1AA</p>
+              <p><span className="font-semibold text-gray-900">Country:</span> United Kingdom</p>
+              <p><span className="font-semibold text-gray-900">Phone:</span> +44 20 7123 4567</p>
+            </div>
+          </div>
+          
+          <div className="bg-gray-50/50 p-6 rounded-2xl border border-gray-100">
+            <h3 className="font-bold text-lg text-gray-900 border-b border-gray-100 pb-3 mb-4">Delivery Address</h3>
+            <div className="text-sm text-gray-600 space-y-1.5">
+              <p><span className="font-semibold text-gray-900">Name:</span> John Smith</p>
+              <p><span className="font-semibold text-gray-900">Company:</span> Globex Inc</p>
+              <p><span className="font-semibold text-gray-900">Address:</span> 456 High St, Floor 2</p>
+              <p><span className="font-semibold text-gray-900">City/Postcode:</span> Manchester, M1 1AA</p>
+              <p><span className="font-semibold text-gray-900">Country:</span> United Kingdom</p>
+              <p><span className="font-semibold text-gray-900">Phone:</span> +44 161 123 4567</p>
+            </div>
+          </div>
+        </div>
+      )}
       <div className="p-6 grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
         {/* Quote Details */}
         <div className="flex flex-col gap-4">
@@ -438,7 +465,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
             </div>
             <div className="pt-3 border-t border-gray-900 flex justify-between items-center mt-2">
               <span className="text-gray-900 font-black text-sm">Total Price</span>
-              <span className="font-black text-xl text-[#081b4c] tracking-tight">£{totalPrice.toFixed(2)}</span>
+              <span className="font-black text-xl text-[#04147A] tracking-tight">£{totalPrice.toFixed(2)}</span>
             </div>
           </div>
         </div>
@@ -516,7 +543,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                     <div className="absolute inset-0 flex items-center" aria-hidden="true">
                       <div className="h-1 w-full bg-white/20" />
                     </div>
-                    <div className="relative flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-[#081b4c]" aria-current="step">
+                    <div className="relative flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-[#04147A]" aria-current="step">
                       <span className="h-2.5 w-2.5 rounded-full bg-white" aria-hidden="true" />
                     </div>
                   </>
@@ -525,7 +552,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                     <div className="absolute inset-0 flex items-center" aria-hidden="true">
                       <div className="h-1 w-full bg-white/20" />
                     </div>
-                    <div className="relative flex h-8 w-8 items-center justify-center rounded-full border-2 border-white/30 bg-[#081b4c] hover:border-white/50">
+                    <div className="relative flex h-8 w-8 items-center justify-center rounded-full border-2 border-white/30 bg-[#04147A] hover:border-white/50">
                       <span className="h-2.5 w-2.5 rounded-full bg-transparent group-hover:bg-white/30" aria-hidden="true" />
                     </div>
                   </>
@@ -549,10 +576,10 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               {/* Delivery Address */}
               <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col">
-                <div className="bg-[#081b4c] border-b border-[#081b4c] p-5 flex justify-between items-start rounded-t-2xl">
+                <div className="bg-[#04147A] border-b border-[#04147A] p-5 flex justify-between items-start rounded-t-2xl">
                   <h2 className="text-lg font-bold text-white tracking-tight">Delivery Address</h2>
                   <div className="flex items-center gap-2">
-                    <button onClick={() => setIsAddressBookOpen(true)} className="w-10 h-10 rounded bg-white/10 text-white hover:bg-white hover:text-[#081b4c] transition-colors flex items-center justify-center shadow-sm">
+                    <button onClick={() => setIsAddressBookOpen(true)} className="w-10 h-10 rounded bg-white/10 text-white hover:bg-white hover:text-[#04147A] transition-colors flex items-center justify-center shadow-sm">
                       <Contact className="w-5 h-5" />
                     </button>
                   </div>
@@ -586,25 +613,33 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
 
                   <InputField label="City Name" type="text" required placeholder="City" value={deliveryAddress.cityName} onChange={(e) => setDeliveryAddress({...deliveryAddress, cityName: e.target.value})} containerClassName="sm:col-span-2" />
                   
-                  <div className="sm:col-span-2 flex items-end gap-3">
-                    <InputField label="Post Code" type="text" required placeholder="Post code" value={deliveryAddress.postCode} onChange={(e) => setDeliveryAddress({...deliveryAddress, postCode: e.target.value})} containerClassName="flex-1" />
-                    <button 
-                      onClick={(e) => { e.preventDefault(); setPostCodeModalTarget('delivery'); setIsPostCodeModalOpen(true); }}
-                      className="h-[42px] px-6 rounded-xl bg-[#081b4c] text-white font-bold text-sm hover:bg-[#061438] transition-colors shadow-sm whitespace-nowrap"
-                    >
-                      POST CODE
-                    </button>
-                  </div>
+                  <InputField 
+                    label="Post Code" 
+                    type="text" 
+                    required 
+                    placeholder="Post code" 
+                    value={deliveryAddress.postCode} 
+                    onChange={(e) => setDeliveryAddress({...deliveryAddress, postCode: e.target.value})} 
+                    containerClassName="sm:col-span-2"
+                    actionButton={
+                      <button 
+                        onClick={(e) => { e.preventDefault(); setPostCodeModalTarget('delivery'); setIsPostCodeModalOpen(true); }}
+                        className="h-[42px] px-6 rounded-xl bg-[#04147A] text-white font-bold text-sm hover:bg-[#061438] transition-colors shadow-sm whitespace-nowrap"
+                      >
+                        POST CODE
+                      </button>
+                    }
+                  />
                   <InputField label="Phone" type="tel" required placeholder="Phone number" value={deliveryAddress.phone} onChange={(e) => setDeliveryAddress({...deliveryAddress, phone: e.target.value})} containerClassName="sm:col-span-2" />
                   <InputField label="Email" type="email" containerClassName="sm:col-span-2" placeholder="Email address" value={deliveryAddress.email} onChange={(e) => setDeliveryAddress({...deliveryAddress, email: e.target.value})} />
 
                   <div className="sm:col-span-2 flex items-center gap-6 mt-1 pt-4 border-t border-gray-100">
                     <label className="flex items-center gap-2 cursor-pointer group">
-                      <input type="checkbox" defaultChecked className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
+                      <input type="checkbox" defaultChecked className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
                       <span className="text-sm font-bold text-gray-700">Save to contacts</span>
                     </label>
                     <label className="flex items-center gap-2 cursor-pointer group">
-                      <input type="checkbox" className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
+                      <input type="checkbox" className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
                       <span className="text-sm font-bold text-gray-700">Residential</span>
                     </label>
                   </div>
@@ -613,9 +648,9 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
 
               {/* Billing Details */}
               <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col">
-                <div className="bg-[#081b4c] border-b border-[#081b4c] p-5 flex justify-between items-center rounded-t-2xl">
+                <div className="bg-[#04147A] border-b border-[#04147A] p-5 flex justify-between items-center rounded-t-2xl">
                   <h2 className="text-lg font-bold text-white tracking-tight">Billing Details</h2>
-                  <button className="w-10 h-10 rounded bg-white/10 text-white hover:bg-white hover:text-[#081b4c] transition-colors flex items-center justify-center shadow-sm" title="Refresh">
+                  <button className="w-10 h-10 rounded bg-white/10 text-white hover:bg-white hover:text-[#04147A] transition-colors flex items-center justify-center shadow-sm" title="Refresh">
                     <RefreshCcw className="w-5 h-5" />
                   </button>
                 </div>
@@ -652,15 +687,15 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                     <label className="text-sm font-bold text-gray-700">Notification Options</label>
                     <div className="flex gap-4">
                       <label className="flex items-center gap-1.5 cursor-pointer group text-sm">
-                        <input type="checkbox" checked={billingDetails.notificationShipment} onChange={(e) => setBillingDetails({...billingDetails, notificationShipment: e.target.checked})} className="w-4 h-4 border-gray-300 rounded text-[#081b4c] focus:ring-[#081b4c]" />
+                        <input type="checkbox" checked={billingDetails.notificationShipment} onChange={(e) => setBillingDetails({...billingDetails, notificationShipment: e.target.checked})} className="w-4 h-4 border-gray-300 rounded text-[#04147A] focus:ring-[#04147A]" />
                         Shipment
                       </label>
                       <label className="flex items-center gap-1.5 cursor-pointer group text-sm">
-                        <input type="checkbox" checked={billingDetails.notificationException} onChange={(e) => setBillingDetails({...billingDetails, notificationException: e.target.checked})} className="w-4 h-4 border-gray-300 rounded text-[#081b4c] focus:ring-[#081b4c]" />
+                        <input type="checkbox" checked={billingDetails.notificationException} onChange={(e) => setBillingDetails({...billingDetails, notificationException: e.target.checked})} className="w-4 h-4 border-gray-300 rounded text-[#04147A] focus:ring-[#04147A]" />
                         Exception
                       </label>
                       <label className="flex items-center gap-1.5 cursor-pointer group text-sm">
-                        <input type="checkbox" checked={billingDetails.notificationDelivery} onChange={(e) => setBillingDetails({...billingDetails, notificationDelivery: e.target.checked})} className="w-4 h-4 border-gray-300 rounded text-[#081b4c] focus:ring-[#081b4c]" />
+                        <input type="checkbox" checked={billingDetails.notificationDelivery} onChange={(e) => setBillingDetails({...billingDetails, notificationDelivery: e.target.checked})} className="w-4 h-4 border-gray-300 rounded text-[#04147A] focus:ring-[#04147A]" />
                         Delivery
                       </label>
                     </div>
@@ -672,15 +707,15 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                     <label className="text-sm font-bold text-gray-700">Additional Notification Options</label>
                     <div className="flex gap-4">
                       <label className="flex items-center gap-1.5 cursor-pointer group text-sm">
-                        <input type="checkbox" checked={billingDetails.additionalShipment} onChange={(e) => setBillingDetails({...billingDetails, additionalShipment: e.target.checked})} className="w-4 h-4 border-gray-300 rounded text-[#081b4c] focus:ring-[#081b4c]" />
+                        <input type="checkbox" checked={billingDetails.additionalShipment} onChange={(e) => setBillingDetails({...billingDetails, additionalShipment: e.target.checked})} className="w-4 h-4 border-gray-300 rounded text-[#04147A] focus:ring-[#04147A]" />
                         Shipment
                       </label>
                       <label className="flex items-center gap-1.5 cursor-pointer group text-sm">
-                        <input type="checkbox" checked={billingDetails.additionalException} onChange={(e) => setBillingDetails({...billingDetails, additionalException: e.target.checked})} className="w-4 h-4 border-gray-300 rounded text-[#081b4c] focus:ring-[#081b4c]" />
+                        <input type="checkbox" checked={billingDetails.additionalException} onChange={(e) => setBillingDetails({...billingDetails, additionalException: e.target.checked})} className="w-4 h-4 border-gray-300 rounded text-[#04147A] focus:ring-[#04147A]" />
                         Exception
                       </label>
                       <label className="flex items-center gap-1.5 cursor-pointer group text-sm">
-                        <input type="checkbox" checked={billingDetails.additionalDelivery} onChange={(e) => setBillingDetails({...billingDetails, additionalDelivery: e.target.checked})} className="w-4 h-4 border-gray-300 rounded text-[#081b4c] focus:ring-[#081b4c]" />
+                        <input type="checkbox" checked={billingDetails.additionalDelivery} onChange={(e) => setBillingDetails({...billingDetails, additionalDelivery: e.target.checked})} className="w-4 h-4 border-gray-300 rounded text-[#04147A] focus:ring-[#04147A]" />
                         Delivery
                       </label>
                     </div>
@@ -702,7 +737,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                     <button 
                       type="button"
                       onClick={handleSwitchAddresses}
-                      className="w-10 h-10 bg-[#081b4c] rounded-full shadow-md flex items-center justify-center hover:bg-[#06153b] transition-all group"
+                      className="w-10 h-10 bg-[#04147A] rounded-full shadow-md flex items-center justify-center hover:bg-[#06153b] transition-all group"
                       title="Switch Addresses"
                     >
                       <ArrowLeftRight className="w-5 h-5 text-white group-hover:rotate-180 transition-transform duration-300" />
@@ -738,7 +773,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
             <>
               {/* Spot Rate Specific Step 3 */}
               <div className="bg-white rounded-2xl shadow-sm border border-gray-100 mb-4 mt-8">
-                <div className="bg-[#081b4c] border-b border-[#081b4c] p-5 rounded-t-2xl">
+                <div className="bg-[#04147A] border-b border-[#04147A] p-5 rounded-t-2xl">
                   <h2 className="text-lg font-extrabold text-white tracking-tight">Step 3 - Shipment & Package Details</h2>
                 </div>
                 
@@ -782,8 +817,8 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                         placeholder="Select one"
                       />
                       <label className="flex items-center gap-2 cursor-pointer group mt-1">
-                        <input type="checkbox" checked={spotRateDetails.liveSameDayCollection} onChange={(e) => setSpotRateDetails({...spotRateDetails, liveSameDayCollection: e.target.checked})} className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
-                        <span className="text-sm font-bold text-gray-700 group-hover:text-[#081b4c] transition-colors">Live Same Day Collection Required</span>
+                        <input type="checkbox" checked={spotRateDetails.liveSameDayCollection} onChange={(e) => setSpotRateDetails({...spotRateDetails, liveSameDayCollection: e.target.checked})} className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
+                        <span className="text-sm font-bold text-gray-700 group-hover:text-[#04147A] transition-colors">Live Same Day Collection Required</span>
                       </label>
                     </div>
                   </div>
@@ -801,8 +836,8 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                         </div>
                       </div>
                       <label className="flex items-center gap-2 cursor-pointer group">
-                        <input type="checkbox" checked={spotRateDetails.liveSameDayDelivery} onChange={(e) => setSpotRateDetails({...spotRateDetails, liveSameDayDelivery: e.target.checked})} className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
-                        <span className="text-sm font-bold text-gray-700 group-hover:text-[#081b4c] transition-colors">Live Same Day Delivery Required</span>
+                        <input type="checkbox" checked={spotRateDetails.liveSameDayDelivery} onChange={(e) => setSpotRateDetails({...spotRateDetails, liveSameDayDelivery: e.target.checked})} className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
+                        <span className="text-sm font-bold text-gray-700 group-hover:text-[#04147A] transition-colors">Live Same Day Delivery Required</span>
                       </label>
                     </div>
 
@@ -871,7 +906,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                       <label className="text-sm font-bold text-gray-700">Enhanced Cover (£)</label>
                       <div className="flex items-center gap-4">
                         <label className="flex items-center gap-2 cursor-pointer text-gray-700 font-bold whitespace-nowrap">
-                          <input type="checkbox" checked={hasEnhancedCover} onChange={(e) => setHasEnhancedCover(e.target.checked)} className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
+                          <input type="checkbox" checked={hasEnhancedCover} onChange={(e) => setHasEnhancedCover(e.target.checked)} className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
                           <span className="text-sm">Optional</span>
                         </label>
                         <input type="number" className="w-full px-4 py-2.5 bg-white border border-gray-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-900/20 focus:border-blue-900 transition-all" value={spotRateDetails.enhancedCoverValue} onChange={(e) => setSpotRateDetails({...spotRateDetails, enhancedCoverValue: e.target.value})} />
@@ -888,14 +923,14 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
 
                     <div className="sm:col-span-2 flex items-center gap-6 mt-2 mb-2">
                       <label className="flex items-center gap-2 cursor-pointer font-bold text-gray-700 text-sm group">
-                        <span className="group-hover:text-[#081b4c] transition-colors">Non Stackable Items?</span>
-                        <input type="checkbox" checked={spotRateDetails.nonStackableItems} onChange={(e) => setSpotRateDetails({...spotRateDetails, nonStackableItems: e.target.checked})} className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
+                        <span className="group-hover:text-[#04147A] transition-colors">Non Stackable Items?</span>
+                        <input type="checkbox" checked={spotRateDetails.nonStackableItems} onChange={(e) => setSpotRateDetails({...spotRateDetails, nonStackableItems: e.target.checked})} className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
                         <CircleHelp className="w-4 h-4 text-blue-400 ml-1" />
                       </label>
                       
                       <label className="flex items-center gap-2 cursor-pointer font-bold text-gray-700 text-sm group">
-                        <span className="group-hover:text-[#081b4c] transition-colors">Hazardous Goods</span>
-                        <input type="checkbox" checked={spotRateDetails.hazardousGoods} onChange={(e) => setSpotRateDetails({...spotRateDetails, hazardousGoods: e.target.checked})} className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
+                        <span className="group-hover:text-[#04147A] transition-colors">Hazardous Goods</span>
+                        <input type="checkbox" checked={spotRateDetails.hazardousGoods} onChange={(e) => setSpotRateDetails({...spotRateDetails, hazardousGoods: e.target.checked})} className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
                       </label>
                     </div>
 
@@ -987,7 +1022,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
           <>
             {/* Pallet Specific Step 3 */}
             <div className="bg-white rounded-2xl shadow-sm border border-gray-100 mb-4">
-              <div className="bg-[#081b4c] border-b border-[#081b4c] p-5 rounded-t-2xl">
+              <div className="bg-[#04147A] border-b border-[#04147A] p-5 rounded-t-2xl">
                 <h2 className="text-lg font-extrabold text-white tracking-tight">Step 3 - Shipment & Package Details</h2>
               </div>
               
@@ -1096,38 +1131,38 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                         type="checkbox" 
                         checked={tailLift}
                         onChange={(e) => setTailLift(e.target.checked)}
-                        className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" 
+                        className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" 
                       />
-                      <span className="group-hover:text-[#081b4c] transition-colors">Tail Lift?</span>
+                      <span className="group-hover:text-[#04147A] transition-colors">Tail Lift?</span>
                     </label>
                     <label className="flex items-center gap-2 cursor-pointer font-bold text-gray-700 text-sm group w-fit">
                       <input 
                         type="checkbox" 
                         checked={sameDayCollection}
                         onChange={(e) => setSameDayCollection(e.target.checked)}
-                        className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" 
+                        className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" 
                       />
-                      <span className="group-hover:text-[#081b4c] transition-colors">Same day collection needed?</span>
+                      <span className="group-hover:text-[#04147A] transition-colors">Same day collection needed?</span>
                     </label>
                     <label className="flex items-center gap-2 cursor-pointer font-bold text-gray-700 text-sm group w-fit">
                       <input 
                         type="checkbox" 
                         checked={amazonShipment}
                         onChange={(e) => setAmazonShipment(e.target.checked)}
-                        className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" 
+                        className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" 
                       />
-                      <span className="group-hover:text-[#081b4c] transition-colors">Amazon Shipment</span>
+                      <span className="group-hover:text-[#04147A] transition-colors">Amazon Shipment</span>
                     </label>
                     <div className="flex items-start gap-2 cursor-pointer group w-fit">
                       <input 
                         type="checkbox" 
                         checked={timedDelivery}
                         onChange={(e) => setTimedDelivery(e.target.checked)}
-                        className="w-4 h-4 mt-0.5 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" 
+                        className="w-4 h-4 mt-0.5 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" 
                         id="timed-delivery"
                       />
                       <div className="flex flex-col">
-                        <label htmlFor="timed-delivery" className="font-bold text-gray-700 text-sm group-hover:text-[#081b4c] transition-colors cursor-pointer">
+                        <label htmlFor="timed-delivery" className="font-bold text-gray-700 text-sm group-hover:text-[#04147A] transition-colors cursor-pointer">
                           Timed delivery slot needed?
                         </label>
                         <span className="text-xs text-gray-500 font-normal">(Extra charges may apply!)</span>
@@ -1142,7 +1177,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
 
             {/* Box Details Section */}
             <div className="bg-white rounded-2xl shadow-sm border border-gray-100 mb-4">
-              <div className="bg-[#081b4c] border-b border-[#081b4c] p-5 rounded-t-2xl">
+              <div className="bg-[#04147A] border-b border-[#04147A] p-5 rounded-t-2xl">
                 <h2 className="text-lg font-extrabold text-white tracking-tight">Box Details</h2>
                 <p className="text-xs text-sm text-blue-100 font-medium mt-0.5">Specify the dimensions and weight for each box.</p>
               </div>
@@ -1164,7 +1199,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                   <div className="flex justify-end -mb-2 mt-2">
                     <button 
                       onClick={(e) => { e.preventDefault(); handleCopyAllBoxes(); }}
-                      className="flex items-center gap-2 px-4 py-2 rounded-xl bg-blue-50 text-[#081b4c] hover:bg-[#081b4c] hover:text-white transition-colors border border-blue-100 shadow-sm font-bold text-sm"
+                      className="flex items-center gap-2 px-4 py-2 rounded-xl bg-blue-50 text-[#04147A] hover:bg-[#04147A] hover:text-white transition-colors border border-blue-100 shadow-sm font-bold text-sm"
                       title="Copy Box 1 to all boxes"
                     >
                       <Files className="w-4 h-4" />
@@ -1233,7 +1268,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
 
           {/* Action Buttons */}
           <div className="flex justify-between items-center gap-4 mt-2">
-            <button className="px-6 py-2.5 text-sm font-bold text-blue-600 bg-blue-50 border border-blue-100 rounded-xl hover:bg-blue-100 transition-colors">
+            <button className="px-6 py-2.5 text-sm font-bold text-white bg-[#04147A] rounded-xl hover:bg-blue-950 transition-colors shadow-sm">
               Quote
             </button>
             <div className="flex justify-end gap-4">
@@ -1243,8 +1278,8 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
               >
                 Reset
               </button>
-              <button className="px-6 py-2.5 text-sm font-bold text-gray-700 bg-white border border-gray-300 rounded-xl hover:bg-gray-50 transition-colors">
-                Save as Draft
+              <button className="px-6 py-2.5 text-sm font-bold text-white bg-[#04147A] rounded-xl hover:bg-blue-950 transition-colors shadow-sm">
+                Save Shipment
               </button>
               {title === "Quick Ship" ? (
                 <button 
@@ -1260,7 +1295,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                 !isDomestic && (
                   <button 
                     onClick={() => setCurrentStep(2)}
-                    className="px-6 py-2.5 text-sm font-bold text-white bg-[#081b4c] rounded-xl hover:bg-blue-950 transition-colors shadow-sm flex items-center gap-2"
+                    className="px-6 py-2.5 text-sm font-bold text-white bg-[#04147A] rounded-xl hover:bg-blue-950 transition-colors shadow-sm flex items-center gap-2"
                   >
                     Next
                     <ChevronRight className="w-4 h-4" />
@@ -1276,12 +1311,13 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
         <div className="flex flex-col gap-8 animate-in slide-in-from-right-8 duration-500">
           {/* Step 4: Additional Shipment Details */}
           <div className="bg-white rounded-2xl shadow-sm border border-gray-100 relative z-20 mt-4">
-            <div className="bg-[#081b4c] border-b border-[#081b4c] p-5 rounded-t-2xl">
+            <div className="bg-[#04147A] border-b border-[#04147A] p-5 rounded-t-2xl">
               <h2 className="text-lg font-extrabold text-white tracking-tight">Step 4: Additional Shipment Details</h2>
               <p className="text-xs text-sm text-blue-100 font-medium mt-0.5">Provide customs and additional information for your shipment.</p>
             </div>
             
             <div className="p-6 grid grid-cols-1 md:grid-cols-2 gap-6 relative">
+              <InputField label="Invoice number" type="text" required placeholder="e.g. INV-100234" />
               <SelectField
                 label="Type of Shipment"
                 options={[
@@ -1290,7 +1326,6 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                 ]}
                 placeholder="Select Type..."
               />
-              <InputField label="Invoice number" type="text" required placeholder="e.g. INV-100234" />
               
               <SelectField
                 label="Commercial Invoice"
@@ -1358,7 +1393,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                   </label>
                   <div className="flex items-start justify-between bg-gray-50/80 border border-gray-200 p-4 rounded-xl mt-1">
                     <div className="flex flex-col sm:flex-row gap-2 sm:gap-4 text-sm">
-                      <span className="font-bold text-[#081b4c] whitespace-nowrap">Customs Information Required</span>
+                      <span className="font-bold text-[#04147A] whitespace-nowrap">Customs Information Required</span>
                       <span className="text-gray-600 leading-relaxed">
                         The below information <strong>must be completed</strong> in order to proceed with paperless invoicing using DHL Express alongside the submission of an uploaded PDF Commercial Invoice.
                       </span>
@@ -1375,8 +1410,8 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                 <div className="md:col-span-2 flex items-start justify-between gap-4 p-4 rounded-xl border border-gray-200 bg-gray-50/50">
                   <div className="flex flex-col sm:flex-row items-start gap-6">
                     <label className="flex items-start gap-2 cursor-pointer group">
-                      <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center transition-colors mt-0.5 ${generateInvoiceType === 'paper' ? "border-[#081b4c]" : "border-gray-300 group-hover:border-gray-400"}`}>
-                        {generateInvoiceType === 'paper' && <div className="w-2.5 h-2.5 bg-[#081b4c] rounded-full" />}
+                      <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center transition-colors mt-0.5 ${generateInvoiceType === 'paper' ? "border-[#04147A]" : "border-gray-300 group-hover:border-gray-400"}`}>
+                        {generateInvoiceType === 'paper' && <div className="w-2.5 h-2.5 bg-[#04147A] rounded-full" />}
                       </div>
                       <input 
                         type="radio" 
@@ -1390,8 +1425,8 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                     </label>
 
                     <label className="flex items-start gap-2 cursor-pointer group opacity-60">
-                      <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center transition-colors mt-0.5 ${generateInvoiceType === 'paperless' ? "border-[#081b4c]" : "border-gray-300 group-hover:border-gray-400"}`}>
-                        {generateInvoiceType === 'paperless' && <div className="w-2.5 h-2.5 bg-[#081b4c] rounded-full" />}
+                      <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center transition-colors mt-0.5 ${generateInvoiceType === 'paperless' ? "border-[#04147A]" : "border-gray-300 group-hover:border-gray-400"}`}>
+                        {generateInvoiceType === 'paperless' && <div className="w-2.5 h-2.5 bg-[#04147A] rounded-full" />}
                       </div>
                       <input 
                         type="radio" 
@@ -1416,7 +1451,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                 <div className="md:col-span-2">
                   <div className="flex items-start justify-between bg-gray-50/80 border border-gray-200 p-4 rounded-xl mt-1">
                     <div className="flex flex-col sm:flex-row gap-2 sm:gap-4 text-sm">
-                      <span className="font-bold text-[#081b4c] whitespace-nowrap">Customs Information Required</span>
+                      <span className="font-bold text-[#04147A] whitespace-nowrap">Customs Information Required</span>
                       <span className="text-gray-600 leading-relaxed">
                         The below information <strong>must be completed</strong> in order to proceed with paperless invoicing using DHL Express alongside the submission of an uploaded PDF Commercial Invoice.
                       </span>
@@ -1490,7 +1525,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
 
           {/* Additional Trade Documents */}
           <div className="bg-white rounded-2xl shadow-sm border border-gray-100 mt-4">
-            <div className="bg-[#081b4c] border-b border-[#081b4c] p-4 flex justify-between items-center rounded-t-2xl">
+            <div className="bg-[#04147A] border-b border-[#04147A] p-4 flex justify-between items-center rounded-t-2xl">
               <div className="flex items-center gap-2">
                 <h2 className="text-base font-extrabold text-white tracking-tight">Additional Trade Documents</h2>
                 <div className="relative group flex items-center">
@@ -1599,33 +1634,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
-              <h3 className="font-bold text-lg text-gray-900 border-b border-gray-100 pb-3 mb-4">Collection Address</h3>
-              <div className="text-sm text-gray-600 space-y-1.5">
-                <p><span className="font-semibold text-gray-900">Name:</span> Jane Doe</p>
-                <p><span className="font-semibold text-gray-900">Company:</span> Acme Corp</p>
-                <p><span className="font-semibold text-gray-900">Address:</span> 123 Main St, Suite 100</p>
-                <p><span className="font-semibold text-gray-900">City/Postcode:</span> London, SW1A 1AA</p>
-                <p><span className="font-semibold text-gray-900">Country:</span> United Kingdom</p>
-                <p><span className="font-semibold text-gray-900">Phone:</span> +44 20 7123 4567</p>
-              </div>
-            </div>
-            
-            <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
-              <h3 className="font-bold text-lg text-gray-900 border-b border-gray-100 pb-3 mb-4">Delivery Address</h3>
-              <div className="text-sm text-gray-600 space-y-1.5">
-                <p><span className="font-semibold text-gray-900">Name:</span> John Smith</p>
-                <p><span className="font-semibold text-gray-900">Company:</span> Globex Inc</p>
-                <p><span className="font-semibold text-gray-900">Address:</span> 456 High St, Floor 2</p>
-                <p><span className="font-semibold text-gray-900">City/Postcode:</span> Manchester, M1 1AA</p>
-                <p><span className="font-semibold text-gray-900">Country:</span> United Kingdom</p>
-                <p><span className="font-semibold text-gray-900">Phone:</span> +44 161 123 4567</p>
-              </div>
-            </div>
-          </div>
-
-          {!isDomestic && renderSummaryBlock()}
+          {!isDomestic && renderSummaryBlock(true)}
 
           <div className="flex justify-between gap-4 mt-2">
             <button 
@@ -1637,11 +1646,10 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
             </button>
             {!isUKToIntl && (
               <button 
-                onClick={() => alert("Proceeding to payment...")}
-                className="px-6 py-2.5 text-sm font-bold text-white bg-[#081b4c] rounded-xl hover:bg-blue-950 transition-colors shadow-sm flex items-center gap-2"
+                onClick={() => alert("Shipment saved!")}
+                className="px-6 py-2.5 text-sm font-bold text-white bg-[#04147A] rounded-xl hover:bg-blue-950 transition-colors shadow-sm flex items-center gap-2"
               >
-                Proceed to Payment
-                <ChevronRight className="w-4 h-4" />
+                Save as Shipment
               </button>
             )}
           </div>

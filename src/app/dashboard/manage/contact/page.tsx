@@ -149,7 +149,7 @@ export default function ContactPage() {
             <Trash2 className="w-4 h-4" />
             Delete All
           </button>
-          <button onClick={handleAddClick} className="bg-white hover:bg-blue-50 text-[#081b4c] px-5 py-2.5 rounded-xl font-bold flex items-center gap-2 shadow-sm transition-colors">
+          <button onClick={handleAddClick} className="bg-white hover:bg-blue-50 text-[#04147A] px-5 py-2.5 rounded-xl font-bold flex items-center gap-2 shadow-sm transition-colors">
             <Plus className="w-5 h-5" />
             Add New Contact
           </button>

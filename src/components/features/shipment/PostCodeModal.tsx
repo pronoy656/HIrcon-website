@@ -52,7 +52,7 @@ export function PostCodeModal({ isOpen, onClose, onSelect }: PostCodeModalProps)
         className="bg-white rounded-2xl shadow-xl w-full max-w-2xl overflow-hidden animate-in zoom-in-95 duration-200 max-h-[90vh] flex flex-col"
         onClick={e => e.stopPropagation()}
       >
-        <div className="flex items-center justify-between p-6 border-b border-gray-100 bg-[#081b4c] shrink-0">
+        <div className="flex items-center justify-between p-6 border-b border-gray-100 bg-[#04147A] shrink-0">
           <div>
             <h2 className="text-xl font-bold text-white tracking-tight">Post Codes</h2>
             <p className="text-sm text-blue-200 mt-1">Available post code formats and details</p>
@@ -70,7 +70,7 @@ export function PostCodeModal({ isOpen, onClose, onSelect }: PostCodeModalProps)
             {postCodeData.map((address, idx) => (
               <div 
                 key={idx} 
-                className="py-4 text-sm font-medium text-gray-700 border-b border-gray-100 last:border-0 hover:text-[#081b4c] transition-colors cursor-pointer"
+                className="py-4 text-sm font-medium text-gray-700 border-b border-gray-100 last:border-0 hover:text-[#04147A] transition-colors cursor-pointer"
                 onClick={() => {
                   if (onSelect) onSelect(address);
                   onClose();

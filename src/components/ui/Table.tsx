@@ -10,7 +10,7 @@ export function Table({ headers, children }: TableProps) {
     <div className="w-full">
       <table className="w-full text-left border-collapse">
         <thead>
-          <tr className="bg-[#081b4c] border-b border-[#081b4c]">
+          <tr className="bg-[#04147A] border-b border-[#04147A]">
             {headers.map((header, index) => (
               <th 
                 key={index} 

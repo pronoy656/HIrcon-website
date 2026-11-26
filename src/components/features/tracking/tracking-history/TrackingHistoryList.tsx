@@ -355,7 +355,7 @@ export function TrackingHistoryList({
                     <button
                       key={page}
                       onClick={() => setCurrentPage(page)}
-                      className={`w-8 h-8 rounded-lg flex items-center justify-center text-sm font-bold transition-colors ${currentPage === page ? "bg-[#081b4c] text-white" : "text-gray-600 hover:bg-gray-100"}`}
+                      className={`w-8 h-8 rounded-lg flex items-center justify-center text-sm font-bold transition-colors ${currentPage === page ? "bg-[#04147A] text-white" : "text-gray-600 hover:bg-gray-100"}`}
                     >
                       {page}
                     </button>

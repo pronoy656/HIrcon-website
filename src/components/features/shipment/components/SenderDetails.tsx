@@ -36,7 +36,7 @@ export const SenderDetails = React.memo(function SenderDetails({
 }: SenderDetailsProps) {
   return (
     <div className="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden flex flex-col h-full">
-      <div className="bg-[#081b4c] border-b border-[#081b4c] p-5 flex justify-between items-start">
+      <div className="bg-[#04147A] border-b border-[#04147A] p-5 flex justify-between items-start">
         <div>
           <h2 className="text-lg font-extrabold text-white tracking-tight">Step 1: Collection Address</h2>
           <p className="text-xs text-blue-100 font-medium mt-0.5">Where is the package coming from?</p>
@@ -56,7 +56,7 @@ export const SenderDetails = React.memo(function SenderDetails({
           actionButton={
             <button 
               onClick={(e) => { e.preventDefault(); setIsAddressBookOpen(true); }}
-              className="w-11 h-[42px] shrink-0 rounded-xl bg-[#081b4c] text-white hover:bg-[#06153b] transition-colors flex items-center justify-center shadow-sm" 
+              className="w-11 h-[42px] shrink-0 rounded-xl bg-[#04147A] text-white hover:bg-[#06153b] transition-colors flex items-center justify-center shadow-sm" 
               title="Address Book"
             >
               <Contact className="w-5 h-5" />
@@ -87,26 +87,34 @@ export const SenderDetails = React.memo(function SenderDetails({
         )}
 
         <InputField label="City Name" type="text" required placeholder="e.g. London" containerClassName="sm:col-span-2" value={collectionAddress.cityName} onChange={(e) => setCollectionAddress({...collectionAddress, cityName: e.target.value})} />
-        <div className="sm:col-span-2 flex items-end gap-3">
-          <InputField label="Post Code" type="text" required placeholder="e.g. SW1A 1AA" containerClassName="flex-1" value={collectionAddress.postCode} onChange={(e) => setCollectionAddress({...collectionAddress, postCode: e.target.value})} />
-          <button 
-            onClick={(e) => { e.preventDefault(); setPostCodeModalTarget('collection'); setIsPostCodeModalOpen(true); }}
-            className="h-[42px] px-6 rounded-xl bg-[#081b4c] text-white font-bold text-sm hover:bg-blue-900 transition-colors shadow-sm whitespace-nowrap"
-          >
-            Post Code
-          </button>
-        </div>
+        <InputField 
+          label="Post Code" 
+          type="text" 
+          required 
+          placeholder="e.g. SW1A 1AA" 
+          containerClassName="sm:col-span-2" 
+          value={collectionAddress.postCode} 
+          onChange={(e) => setCollectionAddress({...collectionAddress, postCode: e.target.value})}
+          actionButton={
+            <button 
+              onClick={(e) => { e.preventDefault(); setPostCodeModalTarget('collection'); setIsPostCodeModalOpen(true); }}
+              className="h-[42px] px-6 rounded-xl bg-[#04147A] text-white font-bold text-sm hover:bg-blue-900 transition-colors shadow-sm whitespace-nowrap"
+            >
+              Post Code
+            </button>
+          }
+        />
         <InputField label="Phone" type="tel" required placeholder="e.g. +44 20 7123 4567" containerClassName="sm:col-span-2" value={collectionAddress.phone} onChange={(e) => setCollectionAddress({...collectionAddress, phone: e.target.value})} />
         <InputField label="Email" type="email" required containerClassName="sm:col-span-2" placeholder="e.g. jane.doe@example.com" value={collectionAddress.email} onChange={(e) => setCollectionAddress({...collectionAddress, email: e.target.value})} />
 
         <div className="sm:col-span-2 flex items-center gap-6 mt-1 pt-4 border-t border-gray-100">
           <label className="flex items-center gap-2 cursor-pointer group">
-            <input type="checkbox" className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
-            <span className="text-sm font-bold text-gray-700 group-hover:text-[#081b4c] transition-colors">Save to Contacts</span>
+            <input type="checkbox" className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
+            <span className="text-sm font-bold text-gray-700 group-hover:text-[#04147A] transition-colors">Save to Contacts</span>
           </label>
           <label className="flex items-center gap-2 cursor-pointer group">
-            <input type="checkbox" className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
-            <span className="text-sm font-bold text-gray-700 group-hover:text-[#081b4c] transition-colors">Residential</span>
+            <input type="checkbox" className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
+            <span className="text-sm font-bold text-gray-700 group-hover:text-[#04147A] transition-colors">Residential</span>
           </label>
         </div>
       </div>

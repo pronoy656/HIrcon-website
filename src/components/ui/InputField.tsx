@@ -7,6 +7,7 @@ interface InputFieldProps extends React.InputHTMLAttributes<HTMLInputElement> {
   optional?: boolean;
   containerClassName?: string;
   tooltip?: React.ReactNode;
+  actionButton?: React.ReactNode;
 }
 
 export function InputField({ 
@@ -16,6 +17,7 @@ export function InputField({
   containerClassName, 
   className,
   tooltip,
+  actionButton,
   ...props 
 }: InputFieldProps) {
   const [isFilled, setIsFilled] = useState(!!props.value || !!props.defaultValue);
@@ -60,6 +62,9 @@ export function InputField({
           {...props}
           onChange={handleChange}
         />
+        {actionButton && (
+          <div className="shrink-0">{actionButton}</div>
+        )}
         <div className="w-5 flex justify-center shrink-0">
           {isFilled && <CheckCircle2 className="w-5 h-5 text-green-500" />}
         </div>

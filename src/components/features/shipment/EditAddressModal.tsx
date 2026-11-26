@@ -46,13 +46,13 @@ export function EditAddressModal({ isOpen, onClose, onSave, initialData, title }
   };
 
   return (
-    <div className="fixed inset-0 z-[60] flex items-center justify-center p-4 bg-[#081b4c]/40 backdrop-blur-sm animate-in fade-in duration-300">
+    <div className="fixed inset-0 z-[60] flex items-center justify-center p-4 bg-[#04147A]/40 backdrop-blur-sm animate-in fade-in duration-300">
       <div 
         className="bg-gray-50 rounded-lg shadow-xl w-full max-w-3xl max-h-[90vh] overflow-hidden flex flex-col"
         onClick={e => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="flex items-center justify-between p-4 bg-[#081b4c] text-white shrink-0">
+        <div className="flex items-center justify-between p-4 bg-[#04147A] text-white shrink-0">
           <h2 className="text-lg font-bold">{title}</h2>
           <button 
             onClick={onClose}
@@ -116,19 +116,18 @@ export function EditAddressModal({ isOpen, onClose, onSave, initialData, title }
               onChange={(e) => handleChange('cityName', e.target.value)}
             />
             
-            <div className="flex items-end gap-2 sm:col-span-2">
-              <div className="flex-1">
-                <InputField
-                  label="Post Code"
-                  required
-                  value={formData.postCode || ''}
-                  onChange={(e) => handleChange('postCode', e.target.value)}
-                />
-              </div>
-              <button className="bg-[#081b4c] text-white px-4 py-2.5 rounded-lg text-sm font-bold hover:bg-blue-950 transition-colors whitespace-nowrap mb-0.5">
-                POST CODE
-              </button>
-            </div>
+            <InputField
+              label="Post Code"
+              required
+              containerClassName="sm:col-span-2"
+              value={formData.postCode || ''}
+              onChange={(e) => handleChange('postCode', e.target.value)}
+              actionButton={
+                <button className="h-[42px] bg-[#04147A] text-white px-4 rounded-xl text-sm font-bold hover:bg-blue-950 transition-colors whitespace-nowrap">
+                  POST CODE
+                </button>
+              }
+            />
             <InputField
               label="Phone"
               required
@@ -156,13 +155,13 @@ export function EditAddressModal({ isOpen, onClose, onSave, initialData, title }
         <div className="p-4 border-t border-gray-200 shrink-0 bg-white flex justify-center gap-4">
           <button 
             onClick={onClose}
-            className="bg-[#081b4c] text-white px-8 py-2.5 rounded text-sm font-bold hover:bg-blue-950 transition-colors"
+            className="bg-[#04147A] text-white px-8 py-2.5 rounded text-sm font-bold hover:bg-blue-950 transition-colors"
           >
             CANCEL
           </button>
           <button 
             onClick={handleSave}
-            className="bg-[#081b4c] text-white px-8 py-2.5 rounded text-sm font-bold hover:bg-blue-950 transition-colors"
+            className="bg-[#04147A] text-white px-8 py-2.5 rounded text-sm font-bold hover:bg-blue-950 transition-colors"
           >
             SAVE
           </button>

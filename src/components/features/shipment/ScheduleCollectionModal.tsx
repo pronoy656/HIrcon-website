@@ -61,7 +61,7 @@ export function ScheduleCollectionModal({ isOpen, onClose, onConfirm }: Schedule
   ];
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#081b4c]/40 backdrop-blur-md animate-in fade-in duration-300">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#04147A]/40 backdrop-blur-md animate-in fade-in duration-300">
       <div 
         className="bg-white rounded-2xl md:rounded-3xl shadow-2xl w-full max-w-4xl max-h-[95vh] md:max-h-[90vh] overflow-hidden animate-in zoom-in-95 duration-300 flex flex-col"
         onClick={e => e.stopPropagation()}
@@ -69,7 +69,7 @@ export function ScheduleCollectionModal({ isOpen, onClose, onConfirm }: Schedule
         {/* Header */}
         <div className="flex items-center justify-between p-5 md:px-8 md:py-6 border-b border-gray-100 shrink-0">
           <div>
-            <h2 className="text-xl md:text-2xl font-extrabold text-[#081b4c] tracking-tight">Schedule Collection / Book Shipment</h2>
+            <h2 className="text-xl md:text-2xl font-extrabold text-[#04147A] tracking-tight">Schedule Collection / Book Shipment</h2>
             <p className="text-xs md:text-sm text-gray-500 mt-1 font-medium">Please provide details for your collection</p>
           </div>
           <button 
@@ -96,17 +96,17 @@ export function ScheduleCollectionModal({ isOpen, onClose, onConfirm }: Schedule
                 <div 
                   key={mode.id}
                   onClick={() => handleModeSelect(mode.id)}
-                  className={`relative flex flex-col items-center justify-center text-center p-4 md:p-5 rounded-2xl cursor-pointer transition-all duration-300 border-2 ${isSelected ? 'border-[#081b4c] bg-[#081b4c]/5 shadow-md scale-[1.02]' : 'border-gray-100 bg-white hover:border-gray-300 hover:bg-gray-50'}`}
+                  className={`relative flex flex-col items-center justify-center text-center p-4 md:p-5 rounded-2xl cursor-pointer transition-all duration-300 border-2 ${isSelected ? 'border-[#04147A] bg-[#04147A]/5 shadow-md scale-[1.02]' : 'border-gray-100 bg-white hover:border-gray-300 hover:bg-gray-50'}`}
                 >
                   {isSelected && (
-                    <div className="absolute top-3 right-3 text-[#081b4c]">
+                    <div className="absolute top-3 right-3 text-[#04147A]">
                       <CheckCircle2 className="w-5 h-5" />
                     </div>
                   )}
-                  <div className={`p-3 rounded-full mb-3 ${isSelected ? 'bg-[#081b4c] text-white' : 'bg-gray-100 text-gray-500'}`}>
+                  <div className={`p-3 rounded-full mb-3 ${isSelected ? 'bg-[#04147A] text-white' : 'bg-gray-100 text-gray-500'}`}>
                     <Icon className="w-6 h-6 md:w-7 md:h-7" />
                   </div>
-                  <h3 className={`font-bold text-sm ${isSelected ? 'text-[#081b4c]' : 'text-gray-700'}`}>
+                  <h3 className={`font-bold text-sm ${isSelected ? 'text-[#04147A]' : 'text-gray-700'}`}>
                     {mode.title}
                   </h3>
                 </div>
@@ -118,7 +118,7 @@ export function ScheduleCollectionModal({ isOpen, onClose, onConfirm }: Schedule
           {(collectionMode === 'today' || collectionMode === 'future') && (
             <div ref={timeLocationRef} className="bg-gray-50/50 p-5 md:p-6 rounded-2xl border border-gray-100 scroll-mt-6">
               <h3 className="text-base font-bold text-gray-800 mb-5 flex items-center gap-2">
-              <Calendar className="w-5 h-5 text-[#081b4c]" />
+              <Calendar className="w-5 h-5 text-[#04147A]" />
               Time & Location Details
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-5">
@@ -191,15 +191,15 @@ export function ScheduleCollectionModal({ isOpen, onClose, onConfirm }: Schedule
                 <label className="text-sm font-bold text-gray-700 block mb-2">Recipient Notification Option</label>
                 <div className="flex items-center gap-4">
                   <label className="flex items-center gap-2 cursor-pointer">
-                    <input type="checkbox" checked={recipientOptions.shipment} onChange={(e) => setRecipientOptions({...recipientOptions, shipment: e.target.checked})} className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
+                    <input type="checkbox" checked={recipientOptions.shipment} onChange={(e) => setRecipientOptions({...recipientOptions, shipment: e.target.checked})} className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
                     <span className="text-sm font-bold text-gray-700">Shipment</span>
                   </label>
                   <label className="flex items-center gap-2 cursor-pointer">
-                    <input type="checkbox" checked={recipientOptions.exception} onChange={(e) => setRecipientOptions({...recipientOptions, exception: e.target.checked})} className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
+                    <input type="checkbox" checked={recipientOptions.exception} onChange={(e) => setRecipientOptions({...recipientOptions, exception: e.target.checked})} className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
                     <span className="text-sm font-bold text-gray-700">Exception</span>
                   </label>
                   <label className="flex items-center gap-2 cursor-pointer">
-                    <input type="checkbox" checked={recipientOptions.delivery} onChange={(e) => setRecipientOptions({...recipientOptions, delivery: e.target.checked})} className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
+                    <input type="checkbox" checked={recipientOptions.delivery} onChange={(e) => setRecipientOptions({...recipientOptions, delivery: e.target.checked})} className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
                     <span className="text-sm font-bold text-gray-700">Delivery</span>
                   </label>
                   <HelpCircle className="w-5 h-5 text-blue-500 cursor-pointer" fill="#3b82f6" color="white" />
@@ -221,15 +221,15 @@ export function ScheduleCollectionModal({ isOpen, onClose, onConfirm }: Schedule
                 <label className="text-sm font-bold text-gray-700 block mb-2">Additional Notification Options</label>
                 <div className="flex items-center gap-4">
                   <label className="flex items-center gap-2 cursor-pointer">
-                    <input type="checkbox" checked={additionalOptions.shipment} onChange={(e) => setAdditionalOptions({...additionalOptions, shipment: e.target.checked})} className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
+                    <input type="checkbox" checked={additionalOptions.shipment} onChange={(e) => setAdditionalOptions({...additionalOptions, shipment: e.target.checked})} className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
                     <span className="text-sm font-bold text-gray-700">Shipment</span>
                   </label>
                   <label className="flex items-center gap-2 cursor-pointer">
-                    <input type="checkbox" checked={additionalOptions.exception} onChange={(e) => setAdditionalOptions({...additionalOptions, exception: e.target.checked})} className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
+                    <input type="checkbox" checked={additionalOptions.exception} onChange={(e) => setAdditionalOptions({...additionalOptions, exception: e.target.checked})} className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
                     <span className="text-sm font-bold text-gray-700">Exception</span>
                   </label>
                   <label className="flex items-center gap-2 cursor-pointer">
-                    <input type="checkbox" checked={additionalOptions.delivery} onChange={(e) => setAdditionalOptions({...additionalOptions, delivery: e.target.checked})} className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" />
+                    <input type="checkbox" checked={additionalOptions.delivery} onChange={(e) => setAdditionalOptions({...additionalOptions, delivery: e.target.checked})} className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" />
                     <span className="text-sm font-bold text-gray-700">Delivery</span>
                   </label>
                   <HelpCircle className="w-5 h-5 text-blue-500 cursor-pointer" fill="#3b82f6" color="white" />
@@ -254,13 +254,13 @@ export function ScheduleCollectionModal({ isOpen, onClose, onConfirm }: Schedule
         <div className="p-5 md:px-8 md:py-5 border-t border-gray-100 flex flex-col md:flex-row md:items-center justify-between gap-5 bg-gray-50 shrink-0 rounded-b-2xl md:rounded-b-3xl">
           <div className="flex flex-col gap-2">
             <label className="flex items-start gap-2.5 cursor-pointer group">
-              <input type="checkbox" checked={exshipTerms} onChange={e => setExshipTerms(e.target.checked)} className="w-4 h-4 md:w-5 md:h-5 text-[#081b4c] shrink-0 border-gray-300 rounded focus:ring-[#081b4c] cursor-pointer mt-0.5" />
+              <input type="checkbox" checked={exshipTerms} onChange={e => setExshipTerms(e.target.checked)} className="w-4 h-4 md:w-5 md:h-5 text-[#04147A] shrink-0 border-gray-300 rounded focus:ring-[#04147A] cursor-pointer mt-0.5" />
               <span className="text-xs md:text-sm font-bold text-gray-700 transition-colors leading-tight">
                 I acknowledge that I have read, understood and accept the <a href="#" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800 hover:underline">ExShip terms and conditions</a>
               </span>
             </label>
             <label className="flex items-start gap-2.5 cursor-pointer group">
-              <input type="checkbox" checked={courierTerms} onChange={e => setCourierTerms(e.target.checked)} className="w-4 h-4 md:w-5 md:h-5 text-[#081b4c] shrink-0 border-gray-300 rounded focus:ring-[#081b4c] cursor-pointer mt-0.5" />
+              <input type="checkbox" checked={courierTerms} onChange={e => setCourierTerms(e.target.checked)} className="w-4 h-4 md:w-5 md:h-5 text-[#04147A] shrink-0 border-gray-300 rounded focus:ring-[#04147A] cursor-pointer mt-0.5" />
               <span className="text-xs md:text-sm font-bold text-gray-700 transition-colors leading-tight">
                 I acknowledge that I have read, understood and accept the <a href="#" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800 hover:underline">terms and conditions of SELECT A SERVICE COMPANY</a>
               </span>
@@ -276,7 +276,7 @@ export function ScheduleCollectionModal({ isOpen, onClose, onConfirm }: Schedule
             <button
               onClick={handleConfirm}
               disabled={!exshipTerms || !courierTerms}
-              className="w-full md:w-auto px-8 py-2.5 bg-[#081b4c] hover:bg-[#06153b] text-white font-bold rounded-xl shadow-md transition-all disabled:opacity-50 disabled:cursor-not-allowed hover:-translate-y-0.5 active:translate-y-0 text-sm"
+              className="w-full md:w-auto px-8 py-2.5 bg-[#04147A] hover:bg-[#06153b] text-white font-bold rounded-xl shadow-md transition-all disabled:opacity-50 disabled:cursor-not-allowed hover:-translate-y-0.5 active:translate-y-0 text-sm"
             >
               Ship
             </button>

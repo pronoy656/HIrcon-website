@@ -52,7 +52,7 @@ export default function PrintManifestPage() {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
         {/* Generic Manifest Card */}
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col">
-          <div className="bg-[#081b4c] p-6 border-b border-[#081b4c]">
+          <div className="bg-[#04147A] p-6 border-b border-[#04147A]">
             <div className="flex items-center gap-3">
               <div className="p-2 bg-blue-500/20 rounded-lg">
                 <FileText className="w-6 h-6 text-blue-100" />
@@ -86,7 +86,7 @@ export default function PrintManifestPage() {
           <div className="p-6 bg-gray-50 border-t border-gray-100 flex justify-end">
             <button 
               onClick={handleGenerateGeneric}
-              className="px-6 py-2.5 bg-[#081b4c] hover:bg-blue-950 text-white font-bold rounded-xl transition-colors shadow-sm flex items-center gap-2"
+              className="px-6 py-2.5 bg-[#04147A] hover:bg-blue-950 text-white font-bold rounded-xl transition-colors shadow-sm flex items-center gap-2"
             >
               <Printer className="w-4 h-4" />
               Generate Manifest
@@ -96,7 +96,7 @@ export default function PrintManifestPage() {
 
         {/* Driver Manifest Card */}
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col">
-          <div className="bg-[#081b4c] p-6 border-b border-[#081b4c]">
+          <div className="bg-[#04147A] p-6 border-b border-[#04147A]">
             <div className="flex items-center gap-3">
               <div className="p-2 bg-blue-500/20 rounded-lg">
                 <Truck className="w-6 h-6 text-blue-100" />
@@ -130,7 +130,7 @@ export default function PrintManifestPage() {
           <div className="p-6 bg-gray-50 border-t border-gray-100 flex justify-end">
             <button 
               onClick={handleGenerateDriver}
-              className="px-6 py-2.5 bg-[#081b4c] hover:bg-blue-950 text-white font-bold rounded-xl transition-colors shadow-sm flex items-center gap-2"
+              className="px-6 py-2.5 bg-[#04147A] hover:bg-blue-950 text-white font-bold rounded-xl transition-colors shadow-sm flex items-center gap-2"
             >
               <Printer className="w-4 h-4" />
               Generate Manifest

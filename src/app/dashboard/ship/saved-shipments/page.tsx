@@ -16,7 +16,7 @@ export default function SavedShipmentsPage() {
   return (
     <div className="min-h-[calc(100vh-80px)] bg-transparent flex flex-col">
       {/* Blue Header Section */}
-      <div className="bg-[#081b4c] w-full pt-12 pb-20 px-6">
+      <div className="bg-[#04147A] w-full pt-12 pb-20 px-6">
         <div className="max-w-5xl mx-auto w-full">
           <h1 className="text-3xl font-bold tracking-tight text-white flex items-center gap-3">
             <Package className="w-8 h-8 text-white" />
@@ -35,7 +35,7 @@ export default function SavedShipmentsPage() {
               <label className="block text-sm font-bold text-gray-700 mb-2">Select a Shipment</label>
               <div className="relative">
                 <select 
-                  className="w-full appearance-none border border-gray-300 rounded-lg px-4 py-3 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#081b4c] focus:border-transparent transition-all"
+                  className="w-full appearance-none border border-gray-300 rounded-lg px-4 py-3 bg-white text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#04147A] focus:border-transparent transition-all"
                   value={selectedOption}
                   onChange={(e) => setSelectedOption(e.target.value)}
                 >
@@ -51,7 +51,7 @@ export default function SavedShipmentsPage() {
             </div>
             
             <button 
-              className="w-full sm:w-auto bg-[#081b4c] hover:bg-[#06153b] text-white px-8 py-3 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-md disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full sm:w-auto bg-[#04147A] hover:bg-[#06153b] text-white px-8 py-3 rounded-lg font-bold flex items-center justify-center gap-2 transition-all shadow-md disabled:opacity-50 disabled:cursor-not-allowed"
               onClick={handleGo}
               disabled={!selectedOption}
             >
@@ -87,7 +87,7 @@ export default function SavedShipmentsPage() {
               </div>
               
               <div className="mt-6 flex justify-end">
-                <button className="text-[#081b4c] hover:text-[#06153b] font-medium text-sm flex items-center gap-1 transition-colors">
+                <button className="text-[#04147A] hover:text-[#06153b] font-medium text-sm flex items-center gap-1 transition-colors">
                   View Full Summary <ChevronRight className="w-4 h-4" />
                 </button>
               </div>

@@ -53,7 +53,7 @@ export const BoxDetails = React.memo(function BoxDetails({
 
   return (
     <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-      <div className="bg-[#081b4c] border-b border-[#081b4c] p-5 rounded-t-2xl">
+      <div className="bg-[#04147A] border-b border-[#04147A] p-5 rounded-t-2xl">
         <h2 className="text-lg font-extrabold text-white tracking-tight">Box Details</h2>
         <p className="text-xs text-blue-100 font-medium mt-0.5">Specify the dimensions, weight, and customs for each box.</p>
       </div>
@@ -81,9 +81,9 @@ export const BoxDetails = React.memo(function BoxDetails({
                     setIsDocument(checked);
                     if (checked) setIsCommodity(false);
                   }}
-                  className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" 
+                  className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" 
                 />
-                <span className="text-sm font-bold text-gray-700 group-hover:text-[#081b4c] transition-colors">Documents</span>
+                <span className="text-sm font-bold text-gray-700 group-hover:text-[#04147A] transition-colors">Documents</span>
               </label>
               <label className="flex items-center gap-2 cursor-pointer group">
                 <input 
@@ -94,9 +94,9 @@ export const BoxDetails = React.memo(function BoxDetails({
                     setIsCommodity(checked);
                     if (checked) setIsDocument(false);
                   }}
-                  className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" 
+                  className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" 
                 />
-                <span className="text-sm font-bold text-gray-700 group-hover:text-[#081b4c] transition-colors">Products and Commodities</span>
+                <span className="text-sm font-bold text-gray-700 group-hover:text-[#04147A] transition-colors">Products and Commodities</span>
               </label>
             </div>
           </div>
@@ -117,7 +117,7 @@ export const BoxDetails = React.memo(function BoxDetails({
                 id="showBoxesSize"
                 checked={showBoxesSize}
                 onChange={(e) => setShowBoxesSize(e.target.checked)}
-                className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]"
+                className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]"
               />
               <label htmlFor="showBoxesSize" className="text-sm text-gray-700 font-bold">
                 Show Boxes Size
@@ -157,7 +157,7 @@ export const BoxDetails = React.memo(function BoxDetails({
               
               <div className="flex flex-col gap-1.5 md:col-span-2">
                 <label className="text-[11px] font-bold text-gray-500 uppercase block mb-1">Weight</label>
-                <div className="flex bg-white rounded-lg border border-gray-200 overflow-hidden focus-within:border-[#081b4c] focus-within:ring-1 focus-within:ring-[#081b4c] transition-all">
+                <div className="flex bg-white rounded-lg border border-gray-200 overflow-hidden focus-within:border-[#04147A] focus-within:ring-1 focus-within:ring-[#04147A] transition-all">
                   <input 
                     type="number" 
                     placeholder="0.0" 
@@ -234,7 +234,7 @@ export const BoxDetails = React.memo(function BoxDetails({
                   {idx < boxesData.length - 1 && (
                     <button 
                       onClick={(e) => { e.preventDefault(); handleCopyNextBox(idx); }}
-                      className="flex items-center justify-center w-[42px] h-[42px] rounded-xl bg-blue-50 text-[#081b4c] hover:bg-[#081b4c] hover:text-white transition-colors border border-blue-100 shadow-sm"
+                      className="flex items-center justify-center w-[42px] h-[42px] rounded-xl bg-blue-50 text-[#04147A] hover:bg-[#04147A] hover:text-white transition-colors border border-blue-100 shadow-sm"
                       title="Copy to next box"
                       aria-label="Copy to next box"
                     >
@@ -244,7 +244,7 @@ export const BoxDetails = React.memo(function BoxDetails({
                   {idx === 0 && (
                     <button 
                       onClick={(e) => { e.preventDefault(); handleCopyAllBoxes(idx); }}
-                      className="flex items-center justify-center w-[42px] h-[42px] rounded-xl bg-blue-50 text-[#081b4c] hover:bg-[#081b4c] hover:text-white transition-colors border border-blue-100 shadow-sm"
+                      className="flex items-center justify-center w-[42px] h-[42px] rounded-xl bg-blue-50 text-[#04147A] hover:bg-[#04147A] hover:text-white transition-colors border border-blue-100 shadow-sm"
                       title="Copy to all boxes"
                       aria-label="Copy to all boxes"
                     >
@@ -261,7 +261,7 @@ export const BoxDetails = React.memo(function BoxDetails({
                 {idx < boxesData.length - 1 && (
                   <button 
                     onClick={(e) => { e.preventDefault(); handleCopyNextBox(idx); }}
-                    className="flex items-center justify-center w-[36px] h-[36px] rounded-lg bg-blue-50 text-[#081b4c] hover:bg-[#081b4c] hover:text-white transition-colors border border-blue-100 shadow-sm"
+                    className="flex items-center justify-center w-[36px] h-[36px] rounded-lg bg-blue-50 text-[#04147A] hover:bg-[#04147A] hover:text-white transition-colors border border-blue-100 shadow-sm"
                     title="Copy to next box"
                   >
                     <ArrowDownToLine className="w-4 h-4" />
@@ -270,7 +270,7 @@ export const BoxDetails = React.memo(function BoxDetails({
                 {idx === 0 && (
                   <button 
                     onClick={(e) => { e.preventDefault(); handleCopyAllBoxes(idx); }}
-                    className="flex items-center justify-center w-[36px] h-[36px] rounded-lg bg-blue-50 text-[#081b4c] hover:bg-[#081b4c] hover:text-white transition-colors border border-blue-100 shadow-sm"
+                    className="flex items-center justify-center w-[36px] h-[36px] rounded-lg bg-blue-50 text-[#04147A] hover:bg-[#04147A] hover:text-white transition-colors border border-blue-100 shadow-sm"
                     title="Copy to all boxes"
                   >
                     <Files className="w-4 h-4" />

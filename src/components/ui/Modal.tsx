@@ -52,7 +52,7 @@ export function Modal({ isOpen, onClose, title, children, footer, maxWidthClass 
         )}
       >
         {/* Modal Header */}
-        <div className="flex items-center justify-between p-5 md:p-6 bg-[#081b4c] flex-shrink-0">
+        <div className="flex items-center justify-between p-5 md:p-6 bg-[#04147A] flex-shrink-0">
           <h3 className="text-lg md:text-xl font-bold text-white tracking-wide">{title}</h3>
           <button 
             onClick={onClose}

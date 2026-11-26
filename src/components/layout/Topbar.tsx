@@ -143,7 +143,7 @@ export function Topbar() {
   };
 
   return (
-    <header className="h-[72px] sm:h-[80px] bg-[#081b4c] px-3 sm:px-6 lg:px-8 flex items-center justify-between sticky top-0 z-50 border-b border-white/10 w-full max-w-full">
+    <header className="h-[72px] sm:h-[80px] bg-[#04147A] px-3 sm:px-6 lg:px-8 flex items-center justify-between sticky top-0 z-50 border-b border-white/10 w-full max-w-full">
       
       {/* Left: Brand Logo */}
       <div className="flex items-center gap-2 shrink-0">
@@ -223,7 +223,7 @@ export function Topbar() {
                         className={clsx(
                           "px-4 py-2.5 text-xs sm:text-sm rounded-xl transition-colors font-medium",
                           isSubActive 
-                            ? "bg-blue-50 text-[#081b4c] font-semibold" 
+                            ? "bg-blue-50 text-[#04147A] font-semibold" 
                             : "text-gray-600 hover:bg-gray-50 hover:text-gray-900"
                         )}
                       >
@@ -245,7 +245,7 @@ export function Topbar() {
         {/* Bell Notifications */}
         <button className="relative text-white/80 hover:text-white transition-colors p-1.5 sm:p-2 rounded-full hover:bg-white/10 shrink-0">
           <Bell className="w-4.5 h-4.5 sm:w-5 sm:h-5" />
-          <span className="absolute top-1 right-1.5 w-2 h-2 bg-red-500 border-2 border-[#081b4c] rounded-full box-content"></span>
+          <span className="absolute top-1 right-1.5 w-2 h-2 bg-red-500 border-2 border-[#04147A] rounded-full box-content"></span>
         </button>
 
         {/* Profile Avatar & Dropdown */}
@@ -273,7 +273,7 @@ export function Topbar() {
               </div>
               
               <div className="px-2 py-1">
-                <button className="w-full text-left px-3 py-2 text-xs sm:text-sm text-gray-700 hover:bg-blue-50/60 hover:text-[#081b4c] rounded-xl flex items-center gap-2.5 font-medium transition-colors">
+                <button className="w-full text-left px-3 py-2 text-xs sm:text-sm text-gray-700 hover:bg-blue-50/60 hover:text-[#04147A] rounded-xl flex items-center gap-2.5 font-medium transition-colors">
                   <User className="w-4 h-4 text-gray-400" />
                   My Profile
                 </button>
@@ -282,7 +282,7 @@ export function Topbar() {
                     setIsProfileOpen(false);
                     setIsPasswordModalOpen(true);
                   }}
-                  className="w-full text-left px-3 py-2 text-xs sm:text-sm text-gray-700 hover:bg-blue-50/60 hover:text-[#081b4c] rounded-xl flex items-center gap-2.5 font-medium transition-colors"
+                  className="w-full text-left px-3 py-2 text-xs sm:text-sm text-gray-700 hover:bg-blue-50/60 hover:text-[#04147A] rounded-xl flex items-center gap-2.5 font-medium transition-colors"
                 >
                   <Lock className="w-4 h-4 text-gray-400" />
                   Change Password
@@ -312,7 +312,7 @@ export function Topbar() {
       {/* Mobile / Tablet Navigation Drawer */}
       {isMobileMenuOpen && (
         <div className="fixed inset-0 top-[72px] sm:top-[80px] bg-slate-900/60 backdrop-blur-sm z-40 lg:hidden animate-in fade-in duration-200 flex flex-col">
-          <div className="bg-[#081b4c] border-b border-white/10 shadow-2xl max-h-[calc(100vh-72px)] overflow-y-auto px-4 py-6 space-y-3">
+          <div className="bg-[#04147A] border-b border-white/10 shadow-2xl max-h-[calc(100vh-72px)] overflow-y-auto px-4 py-6 space-y-3">
             <div className="px-2 pb-2 text-xs font-semibold uppercase tracking-wider text-white/50 border-b border-white/10 mb-2">
               Navigation Menu
             </div>
@@ -395,7 +395,7 @@ export function Topbar() {
             <button onClick={() => {
               setIsPasswordModalOpen(false);
               setPasswordData({ current: "", new: "", confirm: "" });
-            }} className="px-5 py-2 font-bold text-white bg-[#081b4c] hover:bg-[#081845] rounded-xl transition-colors shadow-sm">
+            }} className="px-5 py-2 font-bold text-white bg-[#04147A] hover:bg-[#081845] rounded-xl transition-colors shadow-sm">
               Change Password
             </button>
           </>
@@ -408,7 +408,7 @@ export function Topbar() {
               type="password" 
               value={passwordData.current}
               onChange={e => setPasswordData({...passwordData, current: e.target.value})}
-              className="w-full px-4 py-2 border border-gray-200 rounded-xl focus:ring-2 focus:ring-[#081b4c]/20 focus:border-[#081b4c] outline-none transition-all text-sm"
+              className="w-full px-4 py-2 border border-gray-200 rounded-xl focus:ring-2 focus:ring-[#04147A]/20 focus:border-[#04147A] outline-none transition-all text-sm"
               placeholder="Enter current password"
             />
           </div>
@@ -418,7 +418,7 @@ export function Topbar() {
               type="password" 
               value={passwordData.new}
               onChange={e => setPasswordData({...passwordData, new: e.target.value})}
-              className="w-full px-4 py-2 border border-gray-200 rounded-xl focus:ring-2 focus:ring-[#081b4c]/20 focus:border-[#081b4c] outline-none transition-all text-sm"
+              className="w-full px-4 py-2 border border-gray-200 rounded-xl focus:ring-2 focus:ring-[#04147A]/20 focus:border-[#04147A] outline-none transition-all text-sm"
               placeholder="Enter new password"
             />
           </div>
@@ -428,7 +428,7 @@ export function Topbar() {
               type="password" 
               value={passwordData.confirm}
               onChange={e => setPasswordData({...passwordData, confirm: e.target.value})}
-              className="w-full px-4 py-2 border border-gray-200 rounded-xl focus:ring-2 focus:ring-[#081b4c]/20 focus:border-[#081b4c] outline-none transition-all text-sm"
+              className="w-full px-4 py-2 border border-gray-200 rounded-xl focus:ring-2 focus:ring-[#04147A]/20 focus:border-[#04147A] outline-none transition-all text-sm"
               placeholder="Confirm new password"
             />
           </div>

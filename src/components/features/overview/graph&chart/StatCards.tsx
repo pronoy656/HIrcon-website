@@ -20,7 +20,7 @@ export function StatCards() {
       change: "-2.4%", 
       trend: "down", 
       icon: Truck,
-      color: "text-[#081b4c]",
+      color: "text-[#04147A]",
       bgColor: "bg-blue-50"
     },
 

@@ -46,7 +46,7 @@ export function TrackingFilters() {
       <div className="flex items-center gap-4 h-[42px] relative min-w-0 shrink" ref={statusRef}>
         <div 
           onClick={() => setShowStatusDropdown(!showStatusDropdown)}
-          className="px-2 md:px-3 lg:px-4 py-2 border border-white/20 rounded-xl text-xs lg:text-sm font-bold text-gray-800 focus:outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] w-full lg:w-[210px] min-w-0 bg-white cursor-pointer hover:bg-gray-50 transition-colors flex items-center justify-between h-full shadow-sm"
+          className="px-2 md:px-3 lg:px-4 py-2 border border-white/20 rounded-xl text-xs lg:text-sm font-bold text-gray-800 focus:outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] w-full lg:w-[210px] min-w-0 bg-white cursor-pointer hover:bg-gray-50 transition-colors flex items-center justify-between h-full shadow-sm"
         >
           <span className="truncate pr-2">{status}</span>
           <ChevronDown className={`w-4 h-4 shrink-0 text-gray-400 transition-transform ${showStatusDropdown ? 'rotate-180' : ''}`} />
@@ -127,7 +127,7 @@ export function TrackingActions({
     <div className="flex items-center gap-3 flex-wrap w-full min-w-max mb-6">
       <button 
         onClick={onTrackingAndPodClick}
-        className={`px-5 py-2.5 text-sm font-bold rounded-xl transition-all ${hasSelectedTracking ? 'bg-[#4DB8FF] hover:bg-[#3baee6] text-white shadow-md cursor-pointer' : 'bg-blue-50 text-[#081b4c] opacity-70 cursor-not-allowed'}`}
+        className={`px-5 py-2.5 text-sm font-bold rounded-xl transition-all ${hasSelectedTracking ? 'bg-[#4DB8FF] hover:bg-[#3baee6] text-white shadow-md cursor-pointer' : 'bg-blue-50 text-[#04147A] opacity-70 cursor-not-allowed'}`}
       >
         Tracking & POD
       </button>
@@ -135,10 +135,10 @@ export function TrackingActions({
       <div className="relative" ref={dropdownRef}>
         <button 
           onClick={() => setShowDocsDropdown(!showDocsDropdown)}
-          className="bg-white border border-gray-200 hover:bg-gray-50 text-[#081b4c] px-5 py-2.5 text-sm font-bold rounded-xl transition-colors flex items-center gap-2 shadow-sm"
+          className="bg-white border border-gray-200 hover:bg-gray-50 text-[#04147A] px-5 py-2.5 text-sm font-bold rounded-xl transition-colors flex items-center gap-2 shadow-sm"
         >
           Shipment Documents
-          <ChevronDown className="w-4 h-4 text-[#081b4c]" />
+          <ChevronDown className="w-4 h-4 text-[#04147A]" />
         </button>
 
         {showDocsDropdown && (
@@ -174,7 +174,7 @@ export function TrackingActions({
         Void
       </button>
 
-      <button className="bg-white border border-gray-200 hover:bg-gray-50 text-[#081b4c] px-5 py-2.5 text-sm font-bold rounded-xl transition-colors shadow-sm">
+      <button className="bg-white border border-gray-200 hover:bg-gray-50 text-[#04147A] px-5 py-2.5 text-sm font-bold rounded-xl transition-colors shadow-sm">
         Watch Shipment
       </button>
 

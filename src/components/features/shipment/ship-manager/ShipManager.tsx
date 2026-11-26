@@ -136,16 +136,16 @@ export function ShipManager() {
         <div className="flex flex-wrap items-center gap-2">
           <button 
             onClick={() => setIsNewRecordOpen(!isNewRecordOpen)}
-            className="bg-[#081b4c] hover:bg-[#06143c] text-white text-xs font-semibold px-4 py-2.5 rounded-sm flex items-center gap-2 transition-colors border border-[#081b4c]"
+            className="bg-[#04147A] hover:bg-[#06143c] text-white text-xs font-semibold px-4 py-2.5 rounded-sm flex items-center gap-2 transition-colors border border-[#04147A]"
           >
             NEW RECORD <Plus className="w-4 h-4" />
           </button>
           
-          <button className="bg-white hover:bg-gray-50 text-[#081b4c] border border-[#081b4c] text-xs font-semibold px-4 py-2.5 rounded-sm transition-colors">
+          <button className="bg-white hover:bg-gray-50 text-[#04147A] border border-[#04147A] text-xs font-semibold px-4 py-2.5 rounded-sm transition-colors">
             UPLOAD CSV
           </button>
           
-          <button className="bg-[#081b4c] hover:bg-[#06143c] text-white border border-[#081b4c] text-xs font-semibold px-4 py-2.5 rounded-sm transition-colors">
+          <button className="bg-[#04147A] hover:bg-[#06143c] text-white border border-[#04147A] text-xs font-semibold px-4 py-2.5 rounded-sm transition-colors">
             SAVE CHANGES
           </button>
           
@@ -153,7 +153,7 @@ export function ShipManager() {
           <div className={clsx("relative", isMoreOpen && "z-[60]")} ref={moreRef}>
             <button 
               onClick={() => setIsMoreOpen(!isMoreOpen)}
-              className="bg-white hover:bg-gray-50 text-[#081b4c] border border-[#081b4c] text-xs font-semibold px-4 py-2.5 rounded-sm flex items-center gap-1 transition-colors"
+              className="bg-white hover:bg-gray-50 text-[#04147A] border border-[#04147A] text-xs font-semibold px-4 py-2.5 rounded-sm flex items-center gap-1 transition-colors"
             >
               MORE <ChevronDown className="w-4 h-4" />
             </button>
@@ -177,7 +177,7 @@ export function ShipManager() {
           <div className={clsx("relative", isEcommerceOpen && "z-[60]")} ref={ecommerceRef}>
             <button 
               onClick={() => setIsEcommerceOpen(!isEcommerceOpen)}
-              className="bg-white hover:bg-gray-50 text-[#081b4c] border border-[#081b4c] text-xs font-semibold px-4 py-2.5 rounded-sm flex items-center gap-1 transition-colors"
+              className="bg-white hover:bg-gray-50 text-[#04147A] border border-[#04147A] text-xs font-semibold px-4 py-2.5 rounded-sm flex items-center gap-1 transition-colors"
             >
               ECOMMERCE <ChevronDown className="w-4 h-4" />
             </button>
@@ -232,17 +232,17 @@ export function ShipManager() {
             <button 
               className={clsx(
                 "w-12 h-6 rounded-full relative transition-colors duration-200 ease-in-out border border-gray-300 flex-shrink-0",
-                isBatchProcessing ? "bg-[#081b4c] border-[#081b4c]" : "bg-white"
+                isBatchProcessing ? "bg-[#04147A] border-[#04147A]" : "bg-white"
               )}
             >
               <div 
                 className={clsx(
                   "w-5 h-5 rounded-full absolute top-[1px] transition-transform duration-200 ease-in-out",
-                  isBatchProcessing ? "translate-x-[25px] bg-white" : "translate-x-[1px] bg-[#081b4c]"
+                  isBatchProcessing ? "translate-x-[25px] bg-white" : "translate-x-[1px] bg-[#04147A]"
                 )}
               />
             </button>
-            <span className="text-xs text-[#081b4c] font-bold tracking-wider uppercase select-none group-hover:text-[#06143c] transition-colors">
+            <span className="text-xs text-[#04147A] font-bold tracking-wider uppercase select-none group-hover:text-[#06143c] transition-colors">
               {isBatchProcessing ? 'Switch to Ship Manager' : 'Switch to Batch Processing'}
             </span>
           </div>
@@ -256,7 +256,7 @@ export function ShipManager() {
               <div className={clsx("relative", isQuoteOpen && "z-[60]")} ref={quoteRef}>
                 <button 
                   onClick={() => setIsQuoteOpen(!isQuoteOpen)}
-                  className="bg-white hover:bg-gray-50 text-[#081b4c] border border-[#081b4c] text-xs font-semibold px-4 py-2.5 rounded-sm flex items-center gap-1 transition-colors"
+                  className="bg-white hover:bg-gray-50 text-[#04147A] border border-[#04147A] text-xs font-semibold px-4 py-2.5 rounded-sm flex items-center gap-1 transition-colors"
                 >
                   QUOTE <ChevronDown className="w-4 h-4" />
                 </button>
@@ -289,20 +289,20 @@ export function ShipManager() {
                 )}
               </div>
 
-              <button className="bg-[#081b4c] hover:bg-[#06143c] text-white border border-[#081b4c] text-xs font-semibold px-4 py-2.5 rounded-sm transition-colors">
+              <button className="bg-[#04147A] hover:bg-[#06143c] text-white border border-[#04147A] text-xs font-semibold px-4 py-2.5 rounded-sm transition-colors">
                 SHIP
               </button>
               
-              <button className="bg-white hover:bg-gray-50 text-[#081b4c] border border-[#081b4c] text-xs font-semibold px-4 py-2.5 rounded-sm flex items-center gap-1 transition-colors">
+              <button className="bg-white hover:bg-gray-50 text-[#04147A] border border-[#04147A] text-xs font-semibold px-4 py-2.5 rounded-sm flex items-center gap-1 transition-colors">
                 PRINT <Printer className="w-3.5 h-3.5 ml-1" />
               </button>
             </>
           ) : (
             <>
-              <button className="bg-[#081b4c] hover:bg-[#06143c] text-white border border-[#081b4c] text-xs font-semibold px-4 py-2.5 rounded-sm transition-colors">
+              <button className="bg-[#04147A] hover:bg-[#06143c] text-white border border-[#04147A] text-xs font-semibold px-4 py-2.5 rounded-sm transition-colors">
                 SHIP
               </button>
-              <button className="bg-white hover:bg-gray-50 text-[#081b4c] border border-[#081b4c] text-xs font-semibold px-4 py-2.5 rounded-sm transition-colors">
+              <button className="bg-white hover:bg-gray-50 text-[#04147A] border border-[#04147A] text-xs font-semibold px-4 py-2.5 rounded-sm transition-colors">
                 BATCH LABEL
               </button>
             </>
@@ -319,7 +319,7 @@ export function ShipManager() {
             <div className="flex flex-col">
               <div className="flex items-center justify-between mb-1">
                 <div className="flex items-center text-gray-800">
-                  <span className="font-bold text-base mr-1 text-[#081b4c]">Receiver:</span>
+                  <span className="font-bold text-base mr-1 text-[#04147A]">Receiver:</span>
                   <span className="text-[15px]">{receiverData.contactName} {receiverData.company ? `(${receiverData.company})` : ''}</span>
                 </div>
                 <button onClick={() => setIsReceiverOpen(true)} className="text-gray-600 hover:text-[#249cbd] transition-colors" title="Edit Receiver">
@@ -352,7 +352,7 @@ export function ShipManager() {
             <div className="flex flex-col">
               <div className="flex items-center justify-between mb-1">
                 <div className="flex items-center text-gray-800">
-                  <span className="font-bold text-base mr-1 text-[#081b4c]">Exact Description:</span>
+                  <span className="font-bold text-base mr-1 text-[#04147A]">Exact Description:</span>
                   <span className="text-[15px]">{descriptionData.exactDescription}</span>
                 </div>
                 <button onClick={() => setIsDescriptionOpen(true)} className="text-gray-600 hover:text-[#249cbd] transition-colors" title="Edit Description">
@@ -361,11 +361,11 @@ export function ShipManager() {
               </div>
               <div className="text-[15px] text-gray-800 space-y-1.5 mt-1">
                 <div className="flex items-center">
-                  <span className="font-bold text-base mr-1 text-[#081b4c]">Leave Safe:</span>
+                  <span className="font-bold text-base mr-1 text-[#04147A]">Leave Safe:</span>
                   <span>{descriptionData.leaveSafe}</span>
                 </div>
                 <div className="flex items-center">
-                  <span className="font-bold text-base mr-1 text-[#081b4c]">Reference:</span>
+                  <span className="font-bold text-base mr-1 text-[#04147A]">Reference:</span>
                   <span>{descriptionData.labelSafe}</span>
                 </div>
               </div>
@@ -373,7 +373,7 @@ export function ShipManager() {
           </div>
 
           <div className="mb-6 pb-6 border-b border-gray-100 min-w-[900px]">
-            <button className="w-full bg-[#081b4c] hover:bg-[#0a2463] text-white font-bold py-3.5 rounded-md transition-all tracking-widest shadow-sm">
+            <button className="w-full bg-[#04147A] hover:bg-[#0a2463] text-white font-bold py-3.5 rounded-md transition-all tracking-widest shadow-sm">
               QUOTE
             </button>
           </div>
@@ -458,7 +458,7 @@ export function ShipManager() {
 
                 <div className="flex flex-col gap-1 w-12 text-center flex-shrink-0">
                   <span className="text-xs font-bold text-gray-700">No.</span>
-                  <div className="h-[42px] flex items-center justify-center font-bold text-[#081b4c] bg-gray-50 rounded-xl border border-gray-200">
+                  <div className="h-[42px] flex items-center justify-center font-bold text-[#04147A] bg-gray-50 rounded-xl border border-gray-200">
                     {index + 1}
                   </div>
                 </div>
@@ -582,10 +582,10 @@ export function ShipManager() {
             </div>
           </div>
           
-          <button className="bg-white border border-gray-300 hover:bg-gray-50 text-[#081b4c] text-xs font-bold px-3 h-9 rounded-sm transition-colors">
+          <button className="bg-white border border-gray-300 hover:bg-gray-50 text-[#04147A] text-xs font-bold px-3 h-9 rounded-sm transition-colors">
             ASC
           </button>
-          <button className="bg-[#081b4c] hover:bg-[#06143c] border border-[#081b4c] text-white text-xs font-bold px-3 h-9 rounded-sm transition-colors">
+          <button className="bg-[#04147A] hover:bg-[#06143c] border border-[#04147A] text-white text-xs font-bold px-3 h-9 rounded-sm transition-colors">
             DESC
           </button>
         </div>
@@ -593,9 +593,9 @@ export function ShipManager() {
         {/* Table structure as requested instead of simple list row */}
         <table className="w-full text-left border-collapse min-w-[800px]">
           <thead>
-            <tr className="bg-[#081b4c] text-xs font-semibold text-white uppercase tracking-wider">
+            <tr className="bg-[#04147A] text-xs font-semibold text-white uppercase tracking-wider">
               <th className="py-3 px-4 w-12 text-center">
-                <input type="checkbox" className="w-4 h-4 rounded-sm border-gray-300 text-[#081b4c] focus:ring-[#081b4c]" />
+                <input type="checkbox" className="w-4 h-4 rounded-sm border-gray-300 text-[#04147A] focus:ring-[#04147A]" />
               </th>
               <th className="py-3 px-4">Collection Details</th>
               <th className="py-3 px-4 w-24 text-center">Actions</th>
@@ -604,17 +604,17 @@ export function ShipManager() {
           <tbody>
             <tr className="hover:bg-gray-50 transition-colors border-b border-gray-200 last:border-0 group">
               <td className="py-4 px-4 text-center">
-                <input type="checkbox" defaultChecked className="w-4 h-4 rounded-sm border-gray-300 text-[#081b4c] focus:ring-[#081b4c]" />
+                <input type="checkbox" defaultChecked className="w-4 h-4 rounded-sm border-gray-300 text-[#04147A] focus:ring-[#04147A]" />
               </td>
               <td className="py-4 px-4">
                 <div className="flex flex-col text-sm">
-                  <span className="font-bold text-[#081b4c]">Collection: I Already Have Collection Scheduled</span>
+                  <span className="font-bold text-[#04147A]">Collection: I Already Have Collection Scheduled</span>
                   <span className="text-gray-500 uppercase mt-0.5">JAMES WATKINSON THORNTON 4X4 BREAKERS</span>
                   <span className="text-gray-500 uppercase">HOLDSWORTH ROAD HALIFAX HX3 6SN, UK</span>
                 </div>
               </td>
               <td className="py-4 px-4 text-center">
-                <button onClick={() => setIsEditModalOpen(true)} className="text-gray-400 hover:text-[#081b4c] transition-colors" title="Edit">
+                <button onClick={() => setIsEditModalOpen(true)} className="text-gray-400 hover:text-[#04147A] transition-colors" title="Edit">
                   <Edit className="w-4 h-4 inline-block" />
                 </button>
               </td>
@@ -622,17 +622,17 @@ export function ShipManager() {
             {/* Example row 2 to demonstrate tabular layout */}
              <tr className="hover:bg-gray-50 transition-colors border-b border-gray-200 last:border-0 group">
               <td className="py-4 px-4 text-center">
-                <input type="checkbox" className="w-4 h-4 rounded-sm border-gray-300 text-[#081b4c] focus:ring-[#081b4c]" />
+                <input type="checkbox" className="w-4 h-4 rounded-sm border-gray-300 text-[#04147A] focus:ring-[#04147A]" />
               </td>
               <td className="py-4 px-4">
                 <div className="flex flex-col text-sm">
-                  <span className="font-bold text-[#081b4c]">Collection: Pending Schedule</span>
+                  <span className="font-bold text-[#04147A]">Collection: Pending Schedule</span>
                   <span className="text-gray-500 uppercase mt-0.5">ACME CORP LOGISTICS</span>
                   <span className="text-gray-500 uppercase">123 WAREHOUSE LN LONDON E1 6AN, UK</span>
                 </div>
               </td>
               <td className="py-4 px-4 text-center">
-                <button onClick={() => setIsEditModalOpen(true)} className="text-gray-400 hover:text-[#081b4c] transition-colors" title="Edit">
+                <button onClick={() => setIsEditModalOpen(true)} className="text-gray-400 hover:text-[#04147A] transition-colors" title="Edit">
                   <Edit className="w-4 h-4 inline-block" />
                 </button>
               </td>
@@ -694,7 +694,7 @@ export function ShipManager() {
         footer={
           <>
             <button onClick={() => setIsReceiverOpen(false)} className="px-4 py-2 text-sm font-semibold text-gray-700 hover:bg-gray-100 rounded-md transition-colors">Cancel</button>
-            <button onClick={() => setIsReceiverOpen(false)} className="px-4 py-2 text-sm font-semibold text-white bg-[#081b4c] hover:bg-[#06143c] rounded-md transition-colors">Save</button>
+            <button onClick={() => setIsReceiverOpen(false)} className="px-4 py-2 text-sm font-semibold text-white bg-[#04147A] hover:bg-[#06143c] rounded-md transition-colors">Save</button>
           </>
         }
       >
@@ -736,7 +736,7 @@ export function ShipManager() {
               <InputField required label="Post Code" value={receiverData.postCode} onChange={e => setReceiverData({...receiverData, postCode: e.target.value})} containerClassName="flex-1" />
               <button 
                 onClick={() => setIsPostCodeModalOpen(true)}
-                className="h-[42px] px-4 bg-[#081b4c] hover:bg-[#06143c] text-white text-xs font-semibold rounded-xl transition-colors whitespace-nowrap"
+                className="h-[42px] px-4 bg-[#04147A] hover:bg-[#06143c] text-white text-xs font-semibold rounded-xl transition-colors whitespace-nowrap"
               >
                 Post Code
               </button>
@@ -795,7 +795,7 @@ export function ShipManager() {
         footer={
           <>
             <button onClick={() => setIsDescriptionOpen(false)} className="px-4 py-2 text-sm font-semibold text-gray-700 hover:bg-gray-100 rounded-md transition-colors">Cancel</button>
-            <button onClick={() => setIsDescriptionOpen(false)} className="px-4 py-2 text-sm font-semibold text-white bg-[#081b4c] hover:bg-[#06143c] rounded-md transition-colors">Save</button>
+            <button onClick={() => setIsDescriptionOpen(false)} className="px-4 py-2 text-sm font-semibold text-white bg-[#04147A] hover:bg-[#06143c] rounded-md transition-colors">Save</button>
           </>
         }
       >

@@ -14,7 +14,7 @@ export default function AutoPrintGuidelinesPage() {
         
         <button 
           onClick={() => window.print()}
-          className="absolute top-6 right-6 flex items-center gap-2 bg-[#081b4c] hover:bg-[#081845] text-white font-semibold px-4 py-2 rounded-xl transition-colors print:hidden"
+          className="absolute top-6 right-6 flex items-center gap-2 bg-[#04147A] hover:bg-[#081845] text-white font-semibold px-4 py-2 rounded-xl transition-colors print:hidden"
         >
           <Download className="w-4 h-4" />
           <span className="text-sm">Download PDF</span>
@@ -33,7 +33,7 @@ export default function AutoPrintGuidelinesPage() {
         </div>
 
         <div className="mb-10 bg-[#eff6ff] border border-[#dbeafe] rounded-2xl p-6">
-          <h2 className="text-xl font-bold text-[#081b4c] mb-4 flex items-center gap-2">
+          <h2 className="text-xl font-bold text-[#04147A] mb-4 flex items-center gap-2">
             <Settings className="w-5 h-5" />
             Automatic Print Settings
           </h2>

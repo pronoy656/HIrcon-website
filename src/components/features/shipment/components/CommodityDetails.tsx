@@ -24,7 +24,7 @@ export const CommodityDetails = React.memo(function CommodityDetails({
 }: CommodityDetailsProps) {
   return (
     <div className="bg-white rounded-2xl shadow-sm border border-gray-100 mt-4">
-      <div className="bg-[#081b4c] border-b border-[#081b4c] p-5 flex justify-between items-center rounded-t-2xl">
+      <div className="bg-[#04147A] border-b border-[#04147A] p-5 flex justify-between items-center rounded-t-2xl">
         <div>
           <h2 className="text-lg font-extrabold text-white tracking-tight">Commercial Invoice Details</h2>
           <p className="text-xs text-blue-100 font-medium mt-0.5">Provide itemized details for customs clearance.</p>
@@ -35,7 +35,7 @@ export const CommodityDetails = React.memo(function CommodityDetails({
         <div className="space-y-6 mb-6 pb-6 border-b border-gray-100">
           {invoiceItems.map((item, index) => (
             <div key={item.id} className="grid grid-cols-1 md:grid-cols-6 gap-6 relative p-5 pt-10 bg-gray-50/50 rounded-xl border border-gray-100 mt-4 first:mt-0">
-              <div className="absolute -top-3 -left-3 w-8 h-8 rounded-full bg-[#081b4c] text-white flex items-center justify-center font-bold text-sm border-4 border-white shadow-sm">
+              <div className="absolute -top-3 -left-3 w-8 h-8 rounded-full bg-[#04147A] text-white flex items-center justify-center font-bold text-sm border-4 border-white shadow-sm">
                 {index + 1}
               </div>
               {invoiceItems.length > 1 && (
@@ -64,21 +64,14 @@ export const CommodityDetails = React.memo(function CommodityDetails({
                 />
               </div>
               <div className="md:col-span-6 lg:col-span-3">
-                <InputField 
-                  label="Additional Comment" 
-                  type="text" 
-                  placeholder="Optional comment for this item" 
-                />
-              </div>
-              <div className="md:col-span-3 lg:col-span-1">
-                <InputField label="Unit / Weight" type="number" required placeholder="e.g. 10" />
-              </div>
-              <div className="md:col-span-3 lg:col-span-2">
                 <SelectField
                   label="Manufactured In"
                   options={countryOptions}
                   placeholder="Select Country..."
                 />
+              </div>
+              <div className="md:col-span-3 lg:col-span-1">
+                <InputField label="Unit / Weight" type="number" required placeholder="e.g. 10" />
               </div>
               <div className="md:col-span-3 lg:col-span-2">
                 <InputField label="Commodity code" type="text" placeholder="e.g. 85044030" />
@@ -89,11 +82,18 @@ export const CommodityDetails = React.memo(function CommodityDetails({
               <div className="md:col-span-3 lg:col-span-1">
                 <InputField label="Unit price" type="number" required placeholder="e.g. 50" />
               </div>
-              <div className="md:col-span-3 lg:col-span-2 flex flex-col justify-end">
+              <div className="md:col-span-3 lg:col-span-1 flex flex-col justify-end">
                 <label className="block text-sm font-bold text-gray-700 mb-1.5">Line Total</label>
                 <div className="text-lg font-extrabold text-gray-900 h-[42px] flex items-center">
                   £0.00
                 </div>
+              </div>
+              <div className="md:col-span-6">
+                <InputField 
+                  label="Additional Comment" 
+                  type="text" 
+                  placeholder="Optional comment for this item" 
+                />
               </div>
             </div>
           ))}
@@ -118,28 +118,29 @@ export const CommodityDetails = React.memo(function CommodityDetails({
               <span className="font-black text-gray-900">£0.00</span>
             </div>
             <div className="pt-3 border-t-2 border-gray-900 flex justify-between items-center text-sm">
-              <span className="font-bold text-[#081b4c] uppercase tracking-wide">Total Custom Value</span>
-              <div className="flex items-center gap-2">
-                <span className="text-[#081b4c] font-black">£</span>
-                {isCustomValueEditable ? (
+              <span className="font-bold text-[#04147A] uppercase tracking-wide">Total Custom Value</span>
+              {isCustomValueEditable ? (
+                <div className="flex items-center gap-1.5">
+                  <span className="text-[#04147A] font-black">£</span>
                   <input 
                     type="number" 
                     defaultValue="0.00" 
                     autoFocus
                     onBlur={() => setIsCustomValueEditable(false)}
-                    className="w-24 px-2 py-1 text-right font-black text-[#081b4c] bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-[#081b4c] focus:border-transparent shadow-sm [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
+                    className="w-24 px-2 py-1 text-right font-black text-[#04147A] bg-white border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-[#04147A] focus:border-transparent shadow-sm [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
                   />
-                ) : (
-                  <div 
-                    className="flex items-center gap-2 cursor-pointer group"
-                    onClick={() => setIsCustomValueEditable(true)}
-                    title="Edit Custom Value"
-                  >
-                    <span className="text-right font-black text-[#081b4c] min-w-[3rem]">0.00</span>
-                    <Pen className="w-3.5 h-3.5 text-gray-400 group-hover:text-[#081b4c] transition-colors" />
-                  </div>
-                )}
-              </div>
+                </div>
+              ) : (
+                <button
+                  type="button"
+                  className="flex items-center gap-2 cursor-pointer group"
+                  onClick={() => setIsCustomValueEditable(true)}
+                  title="Edit Custom Value"
+                >
+                  <Pen className="w-3.5 h-3.5 text-gray-400 group-hover:text-[#04147A] transition-colors" />
+                  <span className="font-black text-[#04147A]">£0.00</span>
+                </button>
+              )}
             </div>
           </div>
         </div>

@@ -48,7 +48,7 @@ export function AddressBookModal({ isOpen, onClose, onSelect }: AddressBookModal
     <div className="fixed inset-0 z-[100] flex items-center justify-center bg-black/60 backdrop-blur-sm p-4 animate-in fade-in duration-200">
       <div className="bg-white rounded-2xl shadow-xl w-full max-w-6xl overflow-hidden flex flex-col max-h-[90vh]">
         {/* Header */}
-        <div className="flex items-center justify-between px-6 py-5 bg-[#081b4c] text-white">
+        <div className="flex items-center justify-between px-6 py-5 bg-[#04147A] text-white">
           <h2 className="text-xl font-bold tracking-tight">Address Book</h2>
           <button onClick={onClose} className="p-2 hover:bg-white/10 rounded-full transition-colors">
             <X className="w-5 h-5" />
@@ -64,7 +64,7 @@ export function AddressBookModal({ isOpen, onClose, onSelect }: AddressBookModal
             </div>
             <input
               type="text"
-              className="block w-full pl-11 pr-4 py-3 bg-gray-50 border border-gray-200 rounded-xl text-sm focus:ring-2 focus:ring-[#081b4c]/20 focus:border-[#081b4c] focus:bg-white transition-all outline-none"
+              className="block w-full pl-11 pr-4 py-3 bg-gray-50 border border-gray-200 rounded-xl text-sm focus:ring-2 focus:ring-[#04147A]/20 focus:border-[#04147A] focus:bg-white transition-all outline-none"
               placeholder="Search by Reference, Contact Name, Company, Address, City, Country, Postcode..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
@@ -101,7 +101,7 @@ export function AddressBookModal({ isOpen, onClose, onSelect }: AddressBookModal
                           type="checkbox"
                           checked={selectedId === entry.id}
                           onChange={() => setSelectedId(entry.id)}
-                          className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c] cursor-pointer"
+                          className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A] cursor-pointer"
                         />
                       </td>
                       <td className="px-4 py-3 font-medium text-gray-900">{entry.reference}</td>
@@ -136,7 +136,7 @@ export function AddressBookModal({ isOpen, onClose, onSelect }: AddressBookModal
           <button
             onClick={handleOk}
             disabled={!selectedId}
-            className="px-8 py-2.5 bg-[#081b4c] text-white font-bold rounded-xl hover:bg-blue-950 transition-colors disabled:opacity-50 disabled:cursor-not-allowed shadow-sm"
+            className="px-8 py-2.5 bg-[#04147A] text-white font-bold rounded-xl hover:bg-blue-950 transition-colors disabled:opacity-50 disabled:cursor-not-allowed shadow-sm"
           >
             OK
           </button>

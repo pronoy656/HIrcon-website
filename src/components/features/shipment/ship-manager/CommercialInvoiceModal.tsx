@@ -88,8 +88,8 @@ export function CommercialInvoiceModal({ isOpen, onClose, onSave }: CommercialIn
       maxWidthClass="max-w-6xl"
       footer={
         <>
-          <button onClick={onClose} className="px-6 py-2 text-sm font-semibold text-white bg-[#081b4c] hover:bg-[#06143c] rounded-md transition-colors">CANCEL</button>
-          <button onClick={handleSave} className="px-6 py-2 text-sm font-semibold text-white bg-[#081b4c] hover:bg-[#06143c] rounded-md transition-colors">SAVE</button>
+          <button onClick={onClose} className="px-6 py-2 text-sm font-semibold text-white bg-[#04147A] hover:bg-[#06143c] rounded-md transition-colors">CANCEL</button>
+          <button onClick={handleSave} className="px-6 py-2 text-sm font-semibold text-white bg-[#04147A] hover:bg-[#06143c] rounded-md transition-colors">SAVE</button>
         </>
       }
     >
@@ -275,7 +275,7 @@ export function CommercialInvoiceModal({ isOpen, onClose, onSave }: CommercialIn
                         className="pr-8"
                       />
                       <div 
-                        className="absolute right-3 bottom-2.5 cursor-pointer text-gray-400 hover:text-[#081b4c] transition-colors z-10"
+                        className="absolute right-3 bottom-2.5 cursor-pointer text-gray-400 hover:text-[#04147A] transition-colors z-10"
                         onClick={() => setEditingProductItemId(item.id)}
                       >
                         <Edit className="w-4 h-4 text-inherit" />

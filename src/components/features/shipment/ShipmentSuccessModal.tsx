@@ -47,7 +47,7 @@ export function ShipmentSuccessModal({
           <div className="bg-gray-50 border border-gray-100 rounded-xl p-5 flex flex-col gap-3">
             <div className="flex justify-between items-center">
               <span className="text-sm font-bold text-gray-500">Order Number</span>
-              <span className="text-base font-extrabold text-[#081b4c]">{orderNumber}</span>
+              <span className="text-base font-extrabold text-[#04147A]">{orderNumber}</span>
             </div>
             <hr className="border-gray-200" />
             <div className="flex justify-between items-center">
@@ -56,7 +56,7 @@ export function ShipmentSuccessModal({
             </div>
             <div className="flex justify-between items-center">
               <span className="text-sm font-bold text-gray-500">Total Price</span>
-              <span className="text-sm font-black text-[#081b4c]">£{totalPrice.toFixed(2)}</span>
+              <span className="text-sm font-black text-[#04147A]">£{totalPrice.toFixed(2)}</span>
             </div>
           </div>
 
@@ -76,7 +76,7 @@ export function ShipmentSuccessModal({
             </button>
             <button 
               onClick={onReship}
-              className="flex items-center justify-center gap-2 py-3 px-4 bg-[#081b4c] hover:bg-[#06153b] text-white font-bold rounded-xl transition-colors shadow-sm text-sm sm:col-span-2 mt-2"
+              className="flex items-center justify-center gap-2 py-3 px-4 bg-[#04147A] hover:bg-[#06153b] text-white font-bold rounded-xl transition-colors shadow-sm text-sm sm:col-span-2 mt-2"
             >
               <RefreshCcw className="w-4 h-4" />
               Reship Same Package

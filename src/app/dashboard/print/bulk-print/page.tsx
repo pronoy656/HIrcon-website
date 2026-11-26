@@ -155,7 +155,7 @@ export default function BulkPrintPage() {
           <p className="text-white/80 mt-1">Manage and print multiple shipments and labels at once.</p>
         </div>
         <div className="flex flex-wrap items-center gap-3" ref={menuRef}>
-          <button className="px-4 py-2 bg-white border border-gray-200 text-[#081b4c] rounded-lg hover:bg-gray-50 font-bold text-sm flex items-center gap-2 transition-colors shadow-sm">
+          <button className="px-4 py-2 bg-white border border-gray-200 text-[#04147A] rounded-lg hover:bg-gray-50 font-bold text-sm flex items-center gap-2 transition-colors shadow-sm">
             <Download className="w-4 h-4" /> Export CSV
           </button>
           
@@ -164,7 +164,7 @@ export default function BulkPrintPage() {
             <button 
               onClick={() => setOpenMenu(openMenu === 'a4' ? null : 'a4')}
               className={clsx(
-                "px-4 py-2 bg-white border border-gray-200 text-[#081b4c] rounded-lg font-bold text-sm flex items-center gap-2 transition-colors shadow-sm",
+                "px-4 py-2 bg-white border border-gray-200 text-[#04147A] rounded-lg font-bold text-sm flex items-center gap-2 transition-colors shadow-sm",
                 openMenu === 'a4' ? "bg-gray-50 ring-2 ring-white/20" : "hover:bg-gray-50"
               )}
             >
@@ -176,7 +176,7 @@ export default function BulkPrintPage() {
                   <button 
                     key={opt} 
                     onClick={() => setOpenMenu(null)}
-                    className="w-full text-left px-4 py-2.5 text-sm font-medium text-gray-700 hover:bg-blue-50 hover:text-[#081b4c] transition-colors"
+                    className="w-full text-left px-4 py-2.5 text-sm font-medium text-gray-700 hover:bg-blue-50 hover:text-[#04147A] transition-colors"
                   >
                     {opt}
                   </button>
@@ -190,7 +190,7 @@ export default function BulkPrintPage() {
             <button 
               onClick={() => setOpenMenu(openMenu === 'thermal' ? null : 'thermal')}
               className={clsx(
-                "px-4 py-2 bg-white border border-gray-200 text-[#081b4c] rounded-lg font-bold text-sm flex items-center gap-2 transition-colors shadow-sm",
+                "px-4 py-2 bg-white border border-gray-200 text-[#04147A] rounded-lg font-bold text-sm flex items-center gap-2 transition-colors shadow-sm",
                 openMenu === 'thermal' ? "bg-gray-50 ring-2 ring-white/20" : "hover:bg-gray-50"
               )}
             >
@@ -202,7 +202,7 @@ export default function BulkPrintPage() {
                   <button 
                     key={opt} 
                     onClick={() => setOpenMenu(null)}
-                    className="w-full text-left px-4 py-2.5 text-sm font-medium text-gray-700 hover:bg-blue-50 hover:text-[#081b4c] transition-colors"
+                    className="w-full text-left px-4 py-2.5 text-sm font-medium text-gray-700 hover:bg-blue-50 hover:text-[#04147A] transition-colors"
                   >
                     {opt}
                   </button>
@@ -226,7 +226,7 @@ export default function BulkPrintPage() {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search shipments..."
-                className="w-full appearance-none border border-gray-300 rounded-lg pl-10 pr-4 py-2.5 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#081b4c] focus:border-transparent transition-all"
+                className="w-full appearance-none border border-gray-300 rounded-lg pl-10 pr-4 py-2.5 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#04147A] focus:border-transparent transition-all"
               />
               <Search className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
             </div>
@@ -241,7 +241,7 @@ export default function BulkPrintPage() {
                   type="date" 
                   value={fromDate}
                   onChange={(e) => setFromDate(e.target.value)}
-                  className="w-full appearance-none border border-gray-300 rounded-lg pl-10 pr-4 py-2.5 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#081b4c] focus:border-transparent transition-all"
+                  className="w-full appearance-none border border-gray-300 rounded-lg pl-10 pr-4 py-2.5 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#04147A] focus:border-transparent transition-all"
                 />
                 <Calendar className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
               </div>
@@ -256,7 +256,7 @@ export default function BulkPrintPage() {
                   type="date" 
                   value={toDate}
                   onChange={(e) => setToDate(e.target.value)}
-                  className="w-full appearance-none border border-gray-300 rounded-lg pl-10 pr-4 py-2.5 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#081b4c] focus:border-transparent transition-all"
+                  className="w-full appearance-none border border-gray-300 rounded-lg pl-10 pr-4 py-2.5 bg-white text-gray-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#04147A] focus:border-transparent transition-all"
                 />
                 <Calendar className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
               </div>
@@ -303,7 +303,7 @@ export default function BulkPrintPage() {
             <thead>
               <tr className="bg-gray-50/80 border-b border-gray-200 text-xs uppercase tracking-wider font-semibold text-gray-600">
                 <th className="px-4 py-3 text-center w-12">
-                  <input type="checkbox" className="rounded border-gray-300 text-[#081b4c] focus:ring-[#081b4c]" />
+                  <input type="checkbox" className="rounded border-gray-300 text-[#04147A] focus:ring-[#04147A]" />
                 </th>
                 <th className="px-4 py-3 whitespace-nowrap">Status</th>
                 <th className="px-4 py-3 whitespace-nowrap">Label</th>
@@ -325,7 +325,7 @@ export default function BulkPrintPage() {
               {MOCK_DATA.map((row) => (
                 <tr key={row.id} className="hover:bg-gray-50/50 transition-colors">
                   <td className="px-4 py-3 text-center">
-                    <input type="checkbox" className="rounded border-gray-300 text-[#081b4c] focus:ring-[#081b4c]" />
+                    <input type="checkbox" className="rounded border-gray-300 text-[#04147A] focus:ring-[#04147A]" />
                   </td>
                   <td className="px-4 py-3 whitespace-nowrap">
                     <span className={clsx(
@@ -345,7 +345,7 @@ export default function BulkPrintPage() {
                       {row.label}
                     </span>
                   </td>
-                  <td className="px-4 py-3 whitespace-nowrap font-medium text-[#081b4c] hover:underline cursor-pointer">
+                  <td className="px-4 py-3 whitespace-nowrap font-medium text-[#04147A] hover:underline cursor-pointer">
                     {row.trackingNumber}
                   </td>
                   <td className="px-4 py-3 whitespace-nowrap text-gray-600">{row.carrierRef}</td>

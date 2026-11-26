@@ -55,7 +55,7 @@ const CountrySelect = ({ label, value, onChange }: any) => {
   return (
     <div className="space-y-4 relative" ref={ref}>
       <label className="text-sm font-semibold text-gray-500 tracking-wide uppercase">{label}</label>
-      <div className="w-full px-0 pt-3 pb-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus-within:border-[#081b4c] transition-colors bg-transparent flex items-center justify-between">
+      <div className="w-full px-0 pt-3 pb-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus-within:border-[#04147A] transition-colors bg-transparent flex items-center justify-between">
         <div className="flex items-center gap-3 w-full overflow-hidden">
           {selectedCountry && !open && <FlagImg code={selectedCountry.code} />}
           <input 
@@ -125,7 +125,7 @@ const PremiumSelect = ({ label, value, options, onChange }: any) => {
       {label && <label className="text-xs font-semibold text-gray-500 uppercase">{label}</label>}
       <div 
         onClick={() => setOpen(!open)}
-        className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] cursor-pointer flex items-center justify-between transition-all"
+        className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] cursor-pointer flex items-center justify-between transition-all"
       >
         <span className="font-medium text-gray-700 text-sm truncate">{value || options[0]}</span>
         <ChevronDown className={`w-4 h-4 text-gray-400 transition-transform ${open ? 'rotate-180' : ''}`} />
@@ -160,9 +160,9 @@ const EnhancedCoverCheckbox = ({ id }: { id?: string }) => {
           type="checkbox" 
           checked={checked}
           onChange={(e) => setChecked(e.target.checked)}
-          className="w-4 h-4 rounded border-gray-300 text-[#081b4c] focus:ring-[#081b4c] cursor-pointer" 
+          className="w-4 h-4 rounded border-gray-300 text-[#04147A] focus:ring-[#04147A] cursor-pointer" 
         />
-        <span className="font-semibold text-gray-700 group-hover:text-[#081b4c] transition-colors text-sm">Enhanced Cover</span>
+        <span className="font-semibold text-gray-700 group-hover:text-[#04147A] transition-colors text-sm">Enhanced Cover</span>
       </label>
       {checked && (
         <div className="flex items-center pl-2">
@@ -171,7 +171,7 @@ const EnhancedCoverCheckbox = ({ id }: { id?: string }) => {
             placeholder="e.g. 1000"
             value={amount}
             onChange={(e) => setAmount(e.target.value)}
-            className="w-32 sm:w-48 px-4 py-2.5 text-sm border border-gray-300 rounded-xl focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] outline-none transition-all shadow-sm"
+            className="w-32 sm:w-48 px-4 py-2.5 text-sm border border-gray-300 rounded-xl focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] outline-none transition-all shadow-sm"
           />
         </div>
       )}
@@ -183,10 +183,10 @@ const NonStackableCheckbox = ({ id }: { id?: string }) => {
   return (
     <div className="flex items-center gap-2 group/tooltip relative w-max">
       <label htmlFor={id || "non-stackable"} className="flex items-center gap-2 cursor-pointer group">
-        <input id={id || "non-stackable"} type="checkbox" className="w-4 h-4 rounded border-gray-300 text-[#081b4c] focus:ring-[#081b4c] cursor-pointer" />
-        <span className="font-semibold text-gray-700 group-hover:text-[#081b4c] transition-colors text-sm">Non-stackable</span>
+        <input id={id || "non-stackable"} type="checkbox" className="w-4 h-4 rounded border-gray-300 text-[#04147A] focus:ring-[#04147A] cursor-pointer" />
+        <span className="font-semibold text-gray-700 group-hover:text-[#04147A] transition-colors text-sm">Non-stackable</span>
       </label>
-      <HelpCircle className="w-4 h-4 text-gray-400 hover:text-[#081b4c] cursor-help transition-colors" />
+      <HelpCircle className="w-4 h-4 text-gray-400 hover:text-[#04147A] cursor-help transition-colors" />
       <div className="absolute left-1/2 -translate-x-1/2 bottom-full mb-2 w-48 sm:w-64 bg-gray-900 text-white text-xs p-3 rounded-lg opacity-0 invisible group-hover/tooltip:opacity-100 group-hover/tooltip:visible transition-all z-[60] shadow-lg pointer-events-none text-center">
         A non-stackable shipment is one that cannot be stacked with other freight due to its nature, shape, or fragility.
         <div className="absolute top-full left-1/2 -translate-x-1/2 -mt-1 w-0 h-0 border-x-[6px] border-x-transparent border-t-[6px] border-t-gray-900"></div>
@@ -289,13 +289,13 @@ const AddressBookInput = ({ label, value, onChange, onContactClick, residential,
           setOpen(true);
         }}
         onFocus={() => setOpen(true)}
-        className="w-full px-0 py-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus:outline-none focus:border-[#081b4c] transition-colors bg-transparent placeholder:font-normal placeholder:text-gray-300"
+        className="w-full px-0 py-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus:outline-none focus:border-[#04147A] transition-colors bg-transparent placeholder:font-normal placeholder:text-gray-300"
         placeholder="Type to search..."
       />
       <button 
         type="button" 
         onClick={onContactClick} 
-        className="absolute right-0 top-0 bg-[#081b4c] text-white hover:bg-[#06153b] p-1 rounded transition-colors shadow-sm" 
+        className="absolute right-0 top-0 bg-[#04147A] text-white hover:bg-[#06153b] p-1 rounded transition-colors shadow-sm" 
         title="Select from Address Book"
       >
         <Contact className="w-4 h-4" />
@@ -329,7 +329,7 @@ const AddressBookInput = ({ label, value, onChange, onContactClick, residential,
           type="checkbox" 
           checked={residential}
           onChange={(e) => onResidentialChange(e.target.checked)}
-          className="w-4 h-4 text-[#081b4c] border-gray-300 rounded focus:ring-[#081b4c]" 
+          className="w-4 h-4 text-[#04147A] border-gray-300 rounded focus:ring-[#04147A]" 
         />
         Residential Address
       </label>
@@ -478,19 +478,19 @@ export function QuickQuoteForm() {
                 className={clsx(
                   "relative flex flex-col items-center justify-center gap-3 p-5 rounded-2xl border-[3px] transition-all duration-300",
                   isActive 
-                    ? "border-[#081b4c] bg-white shadow-lg transform scale-[1.02]" 
+                    ? "border-[#04147A] bg-white shadow-lg transform scale-[1.02]" 
                     : "border-gray-200 bg-white hover:bg-blue-50 hover:border-gray-300"
                 )}
               >
                 <div className={clsx(
                   "p-3.5 rounded-full transition-colors",
-                  isActive ? "bg-[#081b4c] text-white" : "bg-gray-100 text-gray-500"
+                  isActive ? "bg-[#04147A] text-white" : "bg-gray-100 text-gray-500"
                 )}>
                   <Icon className="w-7 h-7" />
                 </div>
                 <span className={clsx(
                   "font-bold text-sm text-center",
-                  isActive ? "text-[#081b4c]" : "text-gray-600"
+                  isActive ? "text-[#04147A]" : "text-gray-600"
                 )}>
                   {type.label}
                 </span>
@@ -509,7 +509,7 @@ export function QuickQuoteForm() {
           <div className="flex flex-col items-center mr-10 relative pt-2 pb-2">
             {/* Top Dot (From) */}
             <div className="w-10 h-10 rounded-full bg-blue-50 border-2 border-white shadow-sm flex items-center justify-center z-10 relative">
-              <MapPin className="w-5 h-5 text-[#081b4c]" />
+              <MapPin className="w-5 h-5 text-[#04147A]" />
             </div>
             
             {/* Dotted Line */}
@@ -518,7 +518,7 @@ export function QuickQuoteForm() {
             {/* Switch Locations Button */}
             <button 
               type="button"
-              className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 bg-white border border-gray-200 rounded-full shadow-md flex items-center justify-center text-gray-500 hover:text-[#081b4c] hover:bg-gray-50 transition-all z-20 group"
+              className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 bg-white border border-gray-200 rounded-full shadow-md flex items-center justify-center text-gray-500 hover:text-[#04147A] hover:bg-gray-50 transition-all z-20 group"
               title="Switch locations"
             >
               <ArrowUpDown className="w-4 h-4 group-hover:rotate-180 transition-transform duration-300" />
@@ -526,7 +526,7 @@ export function QuickQuoteForm() {
             
             {/* Bottom Dot (To) */}
             <div className="w-10 h-10 rounded-full bg-blue-50 border-2 border-white shadow-sm flex items-center justify-center z-10 relative">
-              <MapPin className="w-5 h-5 text-[#081b4c]" />
+              <MapPin className="w-5 h-5 text-[#04147A]" />
             </div>
           </div>
 
@@ -545,7 +545,7 @@ export function QuickQuoteForm() {
                       type="text"
                       value={fromState}
                       onChange={(e) => setFromState(e.target.value)}
-                      className="w-full px-0 py-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus:outline-none focus:border-[#081b4c] transition-colors bg-transparent placeholder:font-normal placeholder:text-gray-300"
+                      className="w-full px-0 py-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus:outline-none focus:border-[#04147A] transition-colors bg-transparent placeholder:font-normal placeholder:text-gray-300"
                     />
                   </div>
                 )}
@@ -556,7 +556,7 @@ export function QuickQuoteForm() {
                     type="text"
                     value={fromCity}
                     onChange={(e) => setFromCity(e.target.value)}
-                    className="w-full px-0 py-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus:outline-none focus:border-[#081b4c] transition-colors bg-transparent placeholder:font-normal placeholder:text-gray-300"
+                    className="w-full px-0 py-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus:outline-none focus:border-[#04147A] transition-colors bg-transparent placeholder:font-normal placeholder:text-gray-300"
                   />
                 </div>
 
@@ -566,7 +566,7 @@ export function QuickQuoteForm() {
                     type="text"
                     value={fromPostCode}
                     onChange={(e) => setFromPostCode(e.target.value)}
-                    className="w-full px-0 py-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus:outline-none focus:border-[#081b4c] transition-colors bg-transparent uppercase placeholder:font-normal placeholder:text-gray-300"
+                    className="w-full px-0 py-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus:outline-none focus:border-[#04147A] transition-colors bg-transparent uppercase placeholder:font-normal placeholder:text-gray-300"
                   />
                 </div>
 
@@ -593,7 +593,7 @@ export function QuickQuoteForm() {
                       type="text"
                       value={toState}
                       onChange={(e) => setToState(e.target.value)}
-                      className="w-full px-0 py-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus:outline-none focus:border-[#081b4c] transition-colors bg-transparent uppercase"
+                      className="w-full px-0 py-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus:outline-none focus:border-[#04147A] transition-colors bg-transparent uppercase"
                     />
                   </div>
                 )}
@@ -604,7 +604,7 @@ export function QuickQuoteForm() {
                     type="text"
                     value={toCity}
                     onChange={(e) => setToCity(e.target.value)}
-                    className="w-full px-0 py-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus:outline-none focus:border-[#081b4c] transition-colors bg-transparent uppercase"
+                    className="w-full px-0 py-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus:outline-none focus:border-[#04147A] transition-colors bg-transparent uppercase"
                   />
                 </div>
 
@@ -614,7 +614,7 @@ export function QuickQuoteForm() {
                     type="text"
                     value={toPostCode}
                     onChange={(e) => setToPostCode(e.target.value)}
-                    className="w-full px-0 py-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus:outline-none focus:border-[#081b4c] transition-colors bg-transparent uppercase"
+                    className="w-full px-0 py-3 border-b-2 border-gray-200 text-gray-900 text-lg font-bold focus:outline-none focus:border-[#04147A] transition-colors bg-transparent uppercase"
                   />
                 </div>
 
@@ -645,7 +645,7 @@ export function QuickQuoteForm() {
                     onClick={() => setSubTab('parcels')}
                     className={clsx(
                       "px-6 py-2.5 rounded-full text-sm font-bold transition-all",
-                      subTab === 'parcels' ? "bg-[#081b4c] text-white shadow-md" : "text-gray-500 hover:text-gray-700"
+                      subTab === 'parcels' ? "bg-[#04147A] text-white shadow-md" : "text-gray-500 hover:text-gray-700"
                     )}
                   >
                     Parcels & Packages
@@ -654,7 +654,7 @@ export function QuickQuoteForm() {
                     onClick={() => setSubTab('envelopes')}
                     className={clsx(
                       "px-6 py-2.5 rounded-full text-sm font-bold transition-all",
-                      subTab === 'envelopes' ? "bg-[#081b4c] text-white shadow-md" : "text-gray-500 hover:text-gray-700"
+                      subTab === 'envelopes' ? "bg-[#04147A] text-white shadow-md" : "text-gray-500 hover:text-gray-700"
                     )}
                   >
                     Document
@@ -698,7 +698,7 @@ export function QuickQuoteForm() {
                   <div className="grid grid-cols-1 md:grid-cols-12 items-end gap-4 flex-1">
                     <div className={clsx("space-y-1", !isIntlEnv ? "md:col-span-2" : "md:col-span-3")}>
                       <label className="text-xs font-semibold text-gray-500 uppercase pl-1">Weight</label>
-                      <div className="flex items-center bg-white border border-gray-200 rounded-xl overflow-hidden focus-within:border-[#081b4c] focus-within:ring-1 focus-within:ring-[#081b4c] transition-all">
+                      <div className="flex items-center bg-white border border-gray-200 rounded-xl overflow-hidden focus-within:border-[#04147A] focus-within:ring-1 focus-within:ring-[#04147A] transition-all">
                         <input type="number" placeholder="0.0" value={unit.weight || ''} onChange={(e) => updateUnit(unit.id, 'weight', e.target.value)} className="w-full px-4 py-3 outline-none font-bold text-gray-900 bg-transparent" />
                         <select value={unit.weightUnit || 'kg'} onChange={(e) => updateUnit(unit.id, 'weightUnit', e.target.value)} className="px-3 py-3 bg-gray-50 text-gray-700 font-bold border-l border-gray-200 outline-none cursor-pointer">
                           <option value="kg">kg</option>
@@ -721,17 +721,17 @@ export function QuickQuoteForm() {
                         <div className="md:col-span-7 grid grid-cols-3 gap-4">
                           <div className="space-y-1">
                             <label className="text-xs font-semibold text-gray-500 uppercase pl-1">Length</label>
-                            <input type="number" placeholder="L" value={unit.length || ''} onChange={(e) => updateUnit(unit.id, 'length', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] font-bold text-gray-900 transition-all" />
+                            <input type="number" placeholder="L" value={unit.length || ''} onChange={(e) => updateUnit(unit.id, 'length', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] font-bold text-gray-900 transition-all" />
                           </div>
                           
                           <div className="space-y-1">
                             <label className="text-xs font-semibold text-gray-500 uppercase pl-1">Width</label>
-                            <input type="number" placeholder="W" value={unit.width || ''} onChange={(e) => updateUnit(unit.id, 'width', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] font-bold text-gray-900 transition-all" />
+                            <input type="number" placeholder="W" value={unit.width || ''} onChange={(e) => updateUnit(unit.id, 'width', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] font-bold text-gray-900 transition-all" />
                           </div>
 
                           <div className="space-y-1">
                             <label className="text-xs font-semibold text-gray-500 uppercase pl-1">Height</label>
-                            <input type="number" placeholder="H" value={unit.height || ''} onChange={(e) => updateUnit(unit.id, 'height', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] font-bold text-gray-900 transition-all" />
+                            <input type="number" placeholder="H" value={unit.height || ''} onChange={(e) => updateUnit(unit.id, 'height', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] font-bold text-gray-900 transition-all" />
                           </div>
                         </div>
                       </>
@@ -744,7 +744,7 @@ export function QuickQuoteForm() {
                         {index < units.length - 1 && (
                           <button 
                             onClick={(e) => { e.preventDefault(); handleCopyNextUnit(index); }}
-                            className="flex items-center justify-center w-12 h-[50px] rounded-xl bg-blue-50 text-[#081b4c] hover:bg-[#081b4c] hover:text-white transition-colors border border-blue-100 shadow-sm shrink-0"
+                            className="flex items-center justify-center w-12 h-[50px] rounded-xl bg-blue-50 text-[#04147A] hover:bg-[#04147A] hover:text-white transition-colors border border-blue-100 shadow-sm shrink-0"
                             title="Copy to next"
                           >
                             <ArrowDownToLine className="w-4 h-4" />
@@ -753,7 +753,7 @@ export function QuickQuoteForm() {
                         {index === 0 && (
                           <button 
                             onClick={(e) => { e.preventDefault(); handleCopyAllUnits(index); }}
-                            className="flex items-center justify-center w-12 h-[50px] rounded-xl bg-blue-50 text-[#081b4c] hover:bg-[#081b4c] hover:text-white transition-colors border border-blue-100 shadow-sm shrink-0"
+                            className="flex items-center justify-center w-12 h-[50px] rounded-xl bg-blue-50 text-[#04147A] hover:bg-[#04147A] hover:text-white transition-colors border border-blue-100 shadow-sm shrink-0"
                             title="Copy to all"
                           >
                             <Files className="w-4 h-4" />
@@ -798,7 +798,7 @@ export function QuickQuoteForm() {
                 onClick={() => setPalletTab('boxes')}
                 className={clsx(
                   "px-8 py-2.5 rounded-lg text-sm font-bold transition-all",
-                  palletTab === 'boxes' ? "bg-white text-[#081b4c] shadow-sm" : "text-gray-500 hover:text-gray-700 hover:bg-white/50"
+                  palletTab === 'boxes' ? "bg-white text-[#04147A] shadow-sm" : "text-gray-500 hover:text-gray-700 hover:bg-white/50"
                 )}
               >
                 Pallet Boxes
@@ -807,7 +807,7 @@ export function QuickQuoteForm() {
                 onClick={() => setPalletTab('containers')}
                 className={clsx(
                   "px-8 py-2.5 rounded-lg text-sm font-bold transition-all",
-                  palletTab === 'containers' ? "bg-white text-[#081b4c] shadow-sm" : "text-gray-500 hover:text-gray-700 hover:bg-white/50"
+                  palletTab === 'containers' ? "bg-white text-[#04147A] shadow-sm" : "text-gray-500 hover:text-gray-700 hover:bg-white/50"
                 )}
               >
                 Containers
@@ -833,7 +833,7 @@ export function QuickQuoteForm() {
               <div key={unit.id} className="flex flex-wrap items-end gap-4 p-5 rounded-2xl border border-gray-100 bg-gray-50 relative group/unit">
                 <div className="flex-1 min-w-[140px] space-y-2">
                   <label className="text-xs font-semibold text-gray-500 uppercase">Weight</label>
-                  <div className="flex items-center bg-white border border-gray-200 rounded-xl overflow-hidden focus-within:border-[#081b4c] focus-within:ring-1 focus-within:ring-[#081b4c] transition-all">
+                  <div className="flex items-center bg-white border border-gray-200 rounded-xl overflow-hidden focus-within:border-[#04147A] focus-within:ring-1 focus-within:ring-[#04147A] transition-all">
                     <input type="number" placeholder="0.0" value={unit.weight || ''} onChange={(e) => updatePalletUnit(unit.id, 'weight', e.target.value)} className="w-full px-4 py-3 outline-none font-bold text-gray-900 bg-transparent" />
                     <select value={unit.weightUnit || 'kg'} onChange={(e) => updatePalletUnit(unit.id, 'weightUnit', e.target.value)} className="px-3 py-3 bg-gray-50 text-gray-700 font-bold border-l border-gray-200 outline-none cursor-pointer">
                       <option value="kg">kg</option>
@@ -853,17 +853,17 @@ export function QuickQuoteForm() {
 
                 <div className="flex-1 min-w-[100px] space-y-2">
                   <label className="text-xs font-semibold text-gray-500 uppercase">Length</label>
-                  <input type="number" placeholder="L" value={unit.length || ''} onChange={(e) => updatePalletUnit(unit.id, 'length', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] font-bold text-gray-900 transition-all" />
+                  <input type="number" placeholder="L" value={unit.length || ''} onChange={(e) => updatePalletUnit(unit.id, 'length', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] font-bold text-gray-900 transition-all" />
                 </div>
                 
                 <div className="flex-1 min-w-[100px] space-y-2">
                   <label className="text-xs font-semibold text-gray-500 uppercase">Width</label>
-                  <input type="number" placeholder="W" value={unit.width || ''} onChange={(e) => updatePalletUnit(unit.id, 'width', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] font-bold text-gray-900 transition-all" />
+                  <input type="number" placeholder="W" value={unit.width || ''} onChange={(e) => updatePalletUnit(unit.id, 'width', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] font-bold text-gray-900 transition-all" />
                 </div>
 
                 <div className="flex-1 min-w-[100px] space-y-2">
                   <label className="text-xs font-semibold text-gray-500 uppercase">Height</label>
-                  <input type="number" placeholder="H" value={unit.height || ''} onChange={(e) => updatePalletUnit(unit.id, 'height', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] font-bold text-gray-900 transition-all" />
+                  <input type="number" placeholder="H" value={unit.height || ''} onChange={(e) => updatePalletUnit(unit.id, 'height', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] font-bold text-gray-900 transition-all" />
                 </div>
 
                 {palletUnits.length > 1 && (
@@ -893,7 +893,7 @@ export function QuickQuoteForm() {
           {/* Pickup & Delivery Services */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
             <div className="space-y-6">
-              <h3 className="text-xl font-bold text-[#081b4c] border-b border-gray-100 pb-3">Pickup Services</h3>
+              <h3 className="text-xl font-bold text-[#04147A] border-b border-gray-100 pb-3">Pickup Services</h3>
               <div className="space-y-5">
                 <div className="space-y-2 relative">
                   <PremiumSelect 
@@ -919,13 +919,13 @@ export function QuickQuoteForm() {
                 </div>
                 <div className="space-y-2">
                   <label className="text-xs font-semibold text-gray-500 uppercase">Date</label>
-                  <input type="date" className="w-full px-4 py-3.5 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:bg-white focus:border-[#081b4c] font-medium text-gray-800 text-sm transition-all" />
+                  <input type="date" className="w-full px-4 py-3.5 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:bg-white focus:border-[#04147A] font-medium text-gray-800 text-sm transition-all" />
                 </div>
               </div>
             </div>
 
             <div className="space-y-6">
-              <h3 className="text-xl font-bold text-[#081b4c] border-b border-gray-100 pb-3">Delivery Services</h3>
+              <h3 className="text-xl font-bold text-[#04147A] border-b border-gray-100 pb-3">Delivery Services</h3>
               <div className="space-y-5">
                 <div className="space-y-2">
                   <PremiumSelect 
@@ -951,7 +951,7 @@ export function QuickQuoteForm() {
                 </div>
                 <div className="space-y-2">
                   <label className="text-xs font-semibold text-gray-500 uppercase">Date</label>
-                  <input type="date" className="w-full px-4 py-3.5 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:bg-white focus:border-[#081b4c] font-medium text-gray-800 text-sm transition-all" />
+                  <input type="date" className="w-full px-4 py-3.5 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:bg-white focus:border-[#04147A] font-medium text-gray-800 text-sm transition-all" />
                 </div>
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-2 relative">
@@ -979,7 +979,7 @@ export function QuickQuoteForm() {
 
           {/* Additional Details */}
           <div className="space-y-6">
-            <h3 className="text-xl font-bold text-[#081b4c] border-b border-gray-100 pb-3">Additional Details</h3>
+            <h3 className="text-xl font-bold text-[#04147A] border-b border-gray-100 pb-3">Additional Details</h3>
             
             <div className="flex flex-wrap items-center gap-8">
               <div className="flex flex-wrap items-center gap-8">
@@ -988,7 +988,7 @@ export function QuickQuoteForm() {
               </div>
 
               <div className="flex items-center gap-2">
-                <input type="checkbox" id="hazardous" className="w-5 h-5 rounded border-gray-300 text-[#081b4c] focus:ring-[#081b4c] cursor-pointer" />
+                <input type="checkbox" id="hazardous" className="w-5 h-5 rounded border-gray-300 text-[#04147A] focus:ring-[#04147A] cursor-pointer" />
                 <label htmlFor="hazardous" className="font-semibold text-gray-700 cursor-pointer">This is a hazardous shipment <span className="text-gray-400 font-normal">(i.e. batteries, liquids)</span></label>
               </div>
             </div>
@@ -997,7 +997,7 @@ export function QuickQuoteForm() {
               <label className="text-xs font-semibold text-gray-500 uppercase">Description of Goods</label>
               <textarea 
                 rows={3}
-                className="w-full px-4 py-3.5 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:bg-white focus:border-[#081b4c] font-medium text-gray-800 text-sm transition-all resize-none"
+                className="w-full px-4 py-3.5 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:bg-white focus:border-[#04147A] font-medium text-gray-800 text-sm transition-all resize-none"
                 placeholder="Provide a brief description of the items being shipped..."
               ></textarea>
             </div>
@@ -1024,7 +1024,7 @@ export function QuickQuoteForm() {
                 onClick={() => setSamedayTab('parcels')}
                 className={clsx(
                   "px-6 py-2.5 rounded-full text-sm font-bold transition-all",
-                  samedayTab === 'parcels' ? "bg-[#081b4c] text-white shadow-md" : "text-gray-500 hover:text-gray-700"
+                  samedayTab === 'parcels' ? "bg-[#04147A] text-white shadow-md" : "text-gray-500 hover:text-gray-700"
                 )}
               >
                 Parcel and Packages
@@ -1033,7 +1033,7 @@ export function QuickQuoteForm() {
                 onClick={() => setSamedayTab('envelopes')}
                 className={clsx(
                   "px-6 py-2.5 rounded-full text-sm font-bold transition-all",
-                  samedayTab === 'envelopes' ? "bg-[#081b4c] text-white shadow-md" : "text-gray-500 hover:text-gray-700"
+                  samedayTab === 'envelopes' ? "bg-[#04147A] text-white shadow-md" : "text-gray-500 hover:text-gray-700"
                 )}
               >
                 Carrier Envelopes
@@ -1053,7 +1053,7 @@ export function QuickQuoteForm() {
               <div key={unit.id} className="flex flex-wrap items-end gap-4 p-5 rounded-2xl border border-gray-100 bg-gray-50 relative group/unit">
                 <div className="flex-1 min-w-[140px] space-y-2">
                   <label className="text-xs font-semibold text-gray-500 uppercase">Weight</label>
-                  <div className="flex items-center bg-white border border-gray-200 rounded-xl overflow-hidden focus-within:border-[#081b4c] focus-within:ring-1 focus-within:ring-[#081b4c] transition-all">
+                  <div className="flex items-center bg-white border border-gray-200 rounded-xl overflow-hidden focus-within:border-[#04147A] focus-within:ring-1 focus-within:ring-[#04147A] transition-all">
                     <input type="number" placeholder="0.0" value={unit.weight || ''} onChange={(e) => updateSamedayUnit(unit.id, 'weight', e.target.value)} className="w-full px-4 py-3 outline-none font-bold text-gray-900 bg-transparent" />
                     <select value={unit.weightUnit || 'kg'} onChange={(e) => updateSamedayUnit(unit.id, 'weightUnit', e.target.value)} className="px-3 py-3 bg-gray-50 text-gray-700 font-bold border-l border-gray-200 outline-none cursor-pointer">
                       <option value="kg">kg</option>
@@ -1075,17 +1075,17 @@ export function QuickQuoteForm() {
 
                     <div className="flex-1 min-w-[100px] space-y-2">
                       <label className="text-xs font-semibold text-gray-500 uppercase">Length</label>
-                      <input type="number" placeholder="L" value={unit.length || ''} onChange={(e) => updateSamedayUnit(unit.id, 'length', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] font-bold text-gray-900 transition-all" />
+                      <input type="number" placeholder="L" value={unit.length || ''} onChange={(e) => updateSamedayUnit(unit.id, 'length', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] font-bold text-gray-900 transition-all" />
                     </div>
                     
                     <div className="flex-1 min-w-[100px] space-y-2">
                       <label className="text-xs font-semibold text-gray-500 uppercase">Width</label>
-                      <input type="number" placeholder="W" value={unit.width || ''} onChange={(e) => updateSamedayUnit(unit.id, 'width', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] font-bold text-gray-900 transition-all" />
+                      <input type="number" placeholder="W" value={unit.width || ''} onChange={(e) => updateSamedayUnit(unit.id, 'width', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] font-bold text-gray-900 transition-all" />
                     </div>
 
                     <div className="flex-1 min-w-[100px] space-y-2">
                       <label className="text-xs font-semibold text-gray-500 uppercase">Height</label>
-                      <input type="number" placeholder="H" value={unit.height || ''} onChange={(e) => updateSamedayUnit(unit.id, 'height', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] font-bold text-gray-900 transition-all" />
+                      <input type="number" placeholder="H" value={unit.height || ''} onChange={(e) => updateSamedayUnit(unit.id, 'height', e.target.value)} className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] font-bold text-gray-900 transition-all" />
                     </div>
                   </>
                 )}
@@ -1136,7 +1136,7 @@ export function QuickQuoteForm() {
                 onClick={() => setSpotrateTab('boxes')}
                 className={clsx(
                   "px-6 py-2.5 rounded-full text-sm font-bold transition-all",
-                  spotrateTab === 'boxes' ? "bg-[#081b4c] text-white shadow-md" : "text-gray-500 hover:text-gray-700"
+                  spotrateTab === 'boxes' ? "bg-[#04147A] text-white shadow-md" : "text-gray-500 hover:text-gray-700"
                 )}
               >
                 Pallet or Boxes
@@ -1145,7 +1145,7 @@ export function QuickQuoteForm() {
                 onClick={() => setSpotrateTab('containers')}
                 className={clsx(
                   "px-6 py-2.5 rounded-full text-sm font-bold transition-all",
-                  spotrateTab === 'containers' ? "bg-[#081b4c] text-white shadow-md" : "text-gray-500 hover:text-gray-700"
+                  spotrateTab === 'containers' ? "bg-[#04147A] text-white shadow-md" : "text-gray-500 hover:text-gray-700"
                 )}
               >
                 Containers
@@ -1160,7 +1160,7 @@ export function QuickQuoteForm() {
                 <div className="flex flex-wrap items-end gap-4">
                   <div className="flex-1 min-w-[130px] space-y-2">
                     <label className="text-xs font-semibold text-gray-500 uppercase">Weight</label>
-                    <div className="flex items-center bg-white border border-gray-200 rounded-xl overflow-hidden focus-within:border-[#081b4c] focus-within:ring-1 focus-within:ring-[#081b4c] transition-all">
+                    <div className="flex items-center bg-white border border-gray-200 rounded-xl overflow-hidden focus-within:border-[#04147A] focus-within:ring-1 focus-within:ring-[#04147A] transition-all">
                       <input type="number" placeholder="0.0" value={unit.weight || ''} onChange={(e) => updateSpotrateUnit(unit.id, 'weight', e.target.value)} className="w-full px-4 py-3 outline-none font-bold text-gray-900 bg-transparent" />
                       <select value={unit.weightUnit || 'kg'} onChange={(e) => updateSpotrateUnit(unit.id, 'weightUnit', e.target.value)} className="px-3 py-3 bg-gray-50 text-gray-700 font-bold border-l border-gray-200 outline-none cursor-pointer">
                         <option value="kg">kg</option>
@@ -1208,17 +1208,17 @@ export function QuickQuoteForm() {
 
                   <div className="flex-[0.6] min-w-[70px] space-y-2">
                     <label className="text-xs font-semibold text-gray-500 uppercase">L</label>
-                    <input type="number" placeholder="L" value={unit.length || ''} onChange={(e) => updateSpotrateUnit(unit.id, 'length', e.target.value)} className="w-full px-3 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] font-bold text-gray-900 transition-all" />
+                    <input type="number" placeholder="L" value={unit.length || ''} onChange={(e) => updateSpotrateUnit(unit.id, 'length', e.target.value)} className="w-full px-3 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] font-bold text-gray-900 transition-all" />
                   </div>
                   
                   <div className="flex-[0.6] min-w-[70px] space-y-2">
                     <label className="text-xs font-semibold text-gray-500 uppercase">W</label>
-                    <input type="number" placeholder="W" value={unit.width || ''} onChange={(e) => updateSpotrateUnit(unit.id, 'width', e.target.value)} className="w-full px-3 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] font-bold text-gray-900 transition-all" />
+                    <input type="number" placeholder="W" value={unit.width || ''} onChange={(e) => updateSpotrateUnit(unit.id, 'width', e.target.value)} className="w-full px-3 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] font-bold text-gray-900 transition-all" />
                   </div>
 
                   <div className="flex-[0.6] min-w-[70px] space-y-2">
                     <label className="text-xs font-semibold text-gray-500 uppercase">H</label>
-                    <input type="number" placeholder="H" value={unit.height || ''} onChange={(e) => updateSpotrateUnit(unit.id, 'height', e.target.value)} className="w-full px-3 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] font-bold text-gray-900 transition-all" />
+                    <input type="number" placeholder="H" value={unit.height || ''} onChange={(e) => updateSpotrateUnit(unit.id, 'height', e.target.value)} className="w-full px-3 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] font-bold text-gray-900 transition-all" />
                   </div>
                   
                   {spotrateUnits.length > 1 && (
@@ -1239,7 +1239,7 @@ export function QuickQuoteForm() {
                     placeholder="Enter description of goods..." 
                     value={unit.commodity}
                     onChange={(e) => updateSpotrateUnit(unit.id, 'commodity', e.target.value)}
-                    className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#081b4c] focus:ring-1 focus:ring-[#081b4c] font-medium text-gray-900 transition-all" 
+                    className="w-full px-4 py-3 bg-white border border-gray-200 rounded-xl outline-none focus:border-[#04147A] focus:ring-1 focus:ring-[#04147A] font-medium text-gray-900 transition-all" 
                   />
                 </div>
               </div>
@@ -1261,7 +1261,7 @@ export function QuickQuoteForm() {
           {/* Pickup & Delivery Services */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
             <div className="space-y-6">
-              <h3 className="text-xl font-bold text-[#081b4c] border-b border-gray-100 pb-3">Pickup Services</h3>
+              <h3 className="text-xl font-bold text-[#04147A] border-b border-gray-100 pb-3">Pickup Services</h3>
               <div className="space-y-5">
                 <div className="space-y-2 relative">
                   <PremiumSelect 
@@ -1287,13 +1287,13 @@ export function QuickQuoteForm() {
                 </div>
                 <div className="space-y-2">
                   <label className="text-xs font-semibold text-gray-500 uppercase">Date</label>
-                  <input type="date" className="w-full px-4 py-3.5 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:bg-white focus:border-[#081b4c] font-medium text-gray-800 text-sm transition-all" />
+                  <input type="date" className="w-full px-4 py-3.5 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:bg-white focus:border-[#04147A] font-medium text-gray-800 text-sm transition-all" />
                 </div>
               </div>
             </div>
 
             <div className="space-y-6">
-              <h3 className="text-xl font-bold text-[#081b4c] border-b border-gray-100 pb-3">Delivery Services</h3>
+              <h3 className="text-xl font-bold text-[#04147A] border-b border-gray-100 pb-3">Delivery Services</h3>
               <div className="space-y-5">
                 <div className="space-y-2 relative">
                   <PremiumSelect 
@@ -1319,7 +1319,7 @@ export function QuickQuoteForm() {
                 </div>
                 <div className="space-y-2">
                   <label className="text-xs font-semibold text-gray-500 uppercase">Date</label>
-                  <input type="date" className="w-full px-4 py-3.5 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:bg-white focus:border-[#081b4c] font-medium text-gray-800 text-sm transition-all" />
+                  <input type="date" className="w-full px-4 py-3.5 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:bg-white focus:border-[#04147A] font-medium text-gray-800 text-sm transition-all" />
                 </div>
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-2 relative">
@@ -1347,7 +1347,7 @@ export function QuickQuoteForm() {
 
           {/* Additional Details */}
           <div className="space-y-6">
-            <h3 className="text-xl font-bold text-[#081b4c] border-b border-gray-100 pb-3">Additional Details</h3>
+            <h3 className="text-xl font-bold text-[#04147A] border-b border-gray-100 pb-3">Additional Details</h3>
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-2">
               <div className="space-y-2 relative">
@@ -1392,7 +1392,7 @@ export function QuickQuoteForm() {
               </div>
 
               <div className="flex items-center gap-2">
-                <input type="checkbox" id="sr-hazardous" className="w-5 h-5 rounded border-gray-300 text-[#081b4c] focus:ring-[#081b4c] cursor-pointer" />
+                <input type="checkbox" id="sr-hazardous" className="w-5 h-5 rounded border-gray-300 text-[#04147A] focus:ring-[#04147A] cursor-pointer" />
                 <label htmlFor="sr-hazardous" className="font-semibold text-gray-700 cursor-pointer">This is a hazardous shipment <span className="text-gray-400 font-normal">(i.e. batteries, liquids)</span></label>
               </div>
             </div>
@@ -1401,7 +1401,7 @@ export function QuickQuoteForm() {
               <label className="text-xs font-semibold text-gray-500 uppercase">Note</label>
               <textarea 
                 rows={3}
-                className="w-full px-4 py-3.5 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:bg-white focus:border-[#081b4c] font-medium text-gray-800 text-sm transition-all resize-none"
+                className="w-full px-4 py-3.5 bg-gray-50 border border-gray-200 rounded-xl outline-none focus:bg-white focus:border-[#04147A] font-medium text-gray-800 text-sm transition-all resize-none"
                 placeholder="Add any additional notes here..."
               ></textarea>
             </div>

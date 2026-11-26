@@ -106,13 +106,13 @@ export function TrackingCard({ data, isSelected = false, onClick }: TrackingCard
       <div className={clsx("grid grid-cols-[1.5fr_1fr_1fr_1fr_1.4fr_1.4fr_0.8fr_1fr_1.3fr_1.3fr] w-full divide-x", isSelected ? "divide-white/20" : "divide-gray-100")}>
         {/* Col 1: Tracking / Carrier / Invoice */}
         <div className="flex items-center gap-3 px-3 min-w-0">
-          <div className={clsx("w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0 shadow-md", isSelected ? "bg-white text-[#081b4c]" : "bg-[#081b4c] text-white")}>
+          <div className={clsx("w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0 shadow-md", isSelected ? "bg-white text-[#04147A]" : "bg-[#04147A] text-white")}>
             <div className="flex items-center justify-center w-full h-full text-inherit">
               {data.type === 'ship' ? <Ship className="w-5 h-5" /> : <Truck className="w-5 h-5" />}
             </div>
           </div>
           <div className="flex flex-col gap-0.5 min-w-0">
-            <span className={clsx("text-[18px] font-black leading-tight truncate", isSelected ? "text-white" : "text-[#081b4c]")}>{data.id}</span>
+            <span className={clsx("text-[18px] font-black leading-tight truncate", isSelected ? "text-white" : "text-[#04147A]")}>{data.id}</span>
             <div className="flex flex-col">
               {data.carrierReference && (
                 <span className={clsx("text-[13px] font-medium truncate", isSelected ? "text-white/80" : "text-gray-500")}>Ref: {data.carrierReference}</span>
@@ -215,7 +215,7 @@ export function TrackingCard({ data, isSelected = false, onClick }: TrackingCard
               {data.codeCharges.basePrice && <div className="flex justify-between gap-1 w-full"><span className={labelClass}>Base:</span> <span className={boldValueClass}>{data.codeCharges.basePrice}</span></div>}
               {data.codeCharges.fuel && <div className="flex justify-between gap-1 w-full"><span className={labelClass}>Fuel:</span> <span className={boldValueClass}>{data.codeCharges.fuel}</span></div>}
               {data.codeCharges.vat && <div className="flex justify-between gap-1 w-full"><span className={labelClass}>VAT:</span> <span className={boldValueClass}>{data.codeCharges.vat}</span></div>}
-              {data.codeCharges.total && <div className={clsx("flex justify-between gap-1 w-full mt-0.5 pt-0.5 border-t", isSelected ? "border-white/20" : "border-gray-100")}><span className={clsx("font-bold truncate", isSelected ? "text-white" : "text-gray-600")}>Total:</span> <span className={clsx("font-bold", isSelected ? "text-white" : "text-[#081b4c]")}>{data.codeCharges.total}</span></div>}
+              {data.codeCharges.total && <div className={clsx("flex justify-between gap-1 w-full mt-0.5 pt-0.5 border-t", isSelected ? "border-white/20" : "border-gray-100")}><span className={clsx("font-bold truncate", isSelected ? "text-white" : "text-gray-600")}>Total:</span> <span className={clsx("font-bold", isSelected ? "text-white" : "text-[#04147A]")}>{data.codeCharges.total}</span></div>}
             </div>
           ) : (
             <span className={valueClass}>{data.codeCharges || "-"}</span>
@@ -233,7 +233,7 @@ export function TrackingCard({ data, isSelected = false, onClick }: TrackingCard
               {data.auditCharges.temporaryCharge && <div className="flex justify-between gap-1 w-full"><span className={labelClass}>Temp:</span> <span className={boldValueClass}>{data.auditCharges.temporaryCharge}</span></div>}
               {data.auditCharges.nonStackable && <div className="flex justify-between gap-1 w-full"><span className={labelClass}>Non-Stack:</span> <span className={boldValueClass}>{data.auditCharges.nonStackable}</span></div>}
               {data.auditCharges.surcharge && <div className="flex justify-between gap-1 w-full"><span className={labelClass}>Surchg:</span> <span className={boldValueClass}>{data.auditCharges.surcharge}</span></div>}
-              {data.auditCharges.total && <div className={clsx("flex justify-between gap-1 w-full mt-0.5 pt-0.5 border-t", isSelected ? "border-white/20" : "border-gray-100")}><span className={clsx("font-bold truncate", isSelected ? "text-white" : "text-gray-600")}>Total:</span> <span className={clsx("font-bold", isSelected ? "text-white" : "text-[#081b4c]")}>{data.auditCharges.total}</span></div>}
+              {data.auditCharges.total && <div className={clsx("flex justify-between gap-1 w-full mt-0.5 pt-0.5 border-t", isSelected ? "border-white/20" : "border-gray-100")}><span className={clsx("font-bold truncate", isSelected ? "text-white" : "text-gray-600")}>Total:</span> <span className={clsx("font-bold", isSelected ? "text-white" : "text-[#04147A]")}>{data.auditCharges.total}</span></div>}
             </div>
           ) : (
             <span className={valueClass}>{data.auditCharges || "-"}</span>
