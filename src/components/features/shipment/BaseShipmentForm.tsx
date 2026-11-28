@@ -1341,7 +1341,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
               />
 
               {commercialInvoiceOption === 'upload' && (
-                <div className="md:col-span-2 flex flex-col gap-2">
+                <div className="md:col-span-2 mr-8 flex flex-col gap-2">
                   <label className="text-sm font-bold text-gray-700">Upload Commercial Invoice</label>
                   <label className="flex flex-col items-center justify-center gap-2 border-2 border-dashed border-gray-300 rounded-xl w-full min-h-[8rem] p-6 hover:border-blue-500 hover:bg-blue-50/50 transition-all group bg-white cursor-pointer relative">
                     <input 
@@ -1407,10 +1407,10 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                 </div>
               )}
               {commercialInvoiceOption === 'generate' && (
-                <div className="md:col-span-2 flex items-start justify-between gap-4 p-4 rounded-xl border border-gray-200 bg-gray-50/50">
-                  <div className="flex flex-col sm:flex-row items-start gap-6">
+                <div className="md:col-span-2 mr-8 flex items-start justify-between gap-4 p-4 rounded-xl border border-gray-200 bg-gray-50/50">
+                  <div className="flex-1 grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
                     <label className="flex items-start gap-2 cursor-pointer group">
-                      <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center transition-colors mt-0.5 ${generateInvoiceType === 'paper' ? "border-[#04147A]" : "border-gray-300 group-hover:border-gray-400"}`}>
+                      <div className={`w-5 h-5 shrink-0 rounded-full border-2 flex items-center justify-center transition-colors mt-0.5 ${generateInvoiceType === 'paper' ? "border-[#04147A]" : "border-gray-300 group-hover:border-gray-400"}`}>
                         {generateInvoiceType === 'paper' && <div className="w-2.5 h-2.5 bg-[#04147A] rounded-full" />}
                       </div>
                       <input 
@@ -1425,7 +1425,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                     </label>
 
                     <label className="flex items-start gap-2 cursor-pointer group opacity-60">
-                      <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center transition-colors mt-0.5 ${generateInvoiceType === 'paperless' ? "border-[#04147A]" : "border-gray-300 group-hover:border-gray-400"}`}>
+                      <div className={`w-5 h-5 shrink-0 rounded-full border-2 flex items-center justify-center transition-colors mt-0.5 ${generateInvoiceType === 'paperless' ? "border-[#04147A]" : "border-gray-300 group-hover:border-gray-400"}`}>
                         {generateInvoiceType === 'paperless' && <div className="w-2.5 h-2.5 bg-[#04147A] rounded-full" />}
                       </div>
                       <input 
@@ -1448,7 +1448,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                 </div>
               )}
               {commercialInvoiceOption === 'use_own' && (
-                <div className="md:col-span-2">
+                <div className="md:col-span-2 mr-8">
                   <div className="flex items-start justify-between bg-gray-50/80 border border-gray-200 p-4 rounded-xl mt-1">
                     <div className="flex flex-col sm:flex-row gap-2 sm:gap-4 text-sm">
                       <span className="font-bold text-[#04147A] whitespace-nowrap">Customs Information Required</span>
@@ -1489,7 +1489,7 @@ export function BaseShipmentForm({ title, description }: BaseShipmentFormProps) 
                 ]}
                 placeholder="Select Export Type..."
               />
-              <div className="md:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-4 mt-2 mb-2 bg-gray-50/50 p-4 rounded-xl border border-gray-100">
+              <div className="md:col-span-2 mr-8 grid grid-cols-1 md:grid-cols-2 gap-4 mt-2 mb-2 bg-gray-50/50 p-4 rounded-xl border border-gray-100">
                 <div className="flex flex-col sm:flex-row sm:items-start gap-2 sm:gap-3">
                   <div className="text-sm font-bold text-gray-700 shrink-0 mt-1">Consignor Address</div>
                   <div className="flex items-start gap-2 flex-1 min-w-0 mt-1">
